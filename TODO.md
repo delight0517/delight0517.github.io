@@ -1,5 +1,15 @@
 # 작업 아카이브 TODO
 
+## 2026-10-27 UE Asset Atlas portfolio integration card
+
+- **Project ID/type:** `delight0517.github.io` / public personal portfolio website.
+- **Canonical source:** this checkout, origin `https://github.com/delight0517/delight0517.github.io.git`, branch `main` at `88fed4180416db48b6674aa140f960d36a375390` when work began.
+- **Objective:** add a clearly linked, per-object 3D gallery that reads only explicitly public, optimized GLB derivatives and loads a single selected model on demand.
+- **Allowed QA:** synthetic model/poster fixtures and local static-page inspection. No actual portfolio assets, private selection data, credential changes, repository push, or Pages deployment in this implementation pass.
+- **Dependencies:** the UE Asset Atlas public-selection manifest and local exporter; this site's existing root portfolio and GitHub Pages deployment. Keep existing project cards, sitemap, and scheduled SEO workflow compatible.
+
+- [ ] Build 40 (2026-10-10): AutoWiFi 기능·기여자 소개 페이지를 만들고 포트폴리오 및 사이트맵에 연결. 원작자 Aarnav Koushik의 출처를 유지하고 원본 저장소에 LICENSE가 없어 별도 라이선스를 만들지 않음. 웹 배포 준비 후 공개 URL 응답 확인 필요. 원본 앱 저장소는 인증 계정의 push 권한이 없어 별도 공개는 미완료.
+
 - [x] Build 1 (2026-09-25): `/archive/` 아카이브 초안. Build 2에서 루트 첫 화면으로 대체.
 - [x] Build 2 (2026-09-25): 루트 첫 화면을 자체 앱·웹 작업을 전시하는 3D 회전형 아카이브로 교체. 야생동물 콘텐츠는 사용하지 않고, 확인된 앱 스크린샷과 프로젝트 커버를 사용.
 - [x] 앱·웹 20개 항목, 필터·상세 보기·작업 링크·문의 경로 구성. 인트로 릴과 반응형 터치 조작 포함.
@@ -395,3 +405,38 @@ https://delight0517.github.io/
 - [x] Read-only live check: `/api/health` returned HTTP 200; `GET /api/auth/account` returned HTTP 404. These GET responses do not establish DELETE behavior.
 - [x] Current fetched `origin/main` (`3a67af92a18be7462b4dd3edd59377a57847f0ce`) mounts `routes/auth.js` and `routes/account.js`; neither exposes `DELETE /api/auth/account`, and no `accountDeletion` service exists in that origin. The Everytime client still calls that DELETE path and describes a seven-day soft-delete. The inspected Git refs do not establish which branch is deployed on Render.
 - [ ] Keep deletion/retention policy wording unresolved until the deployed branch and DELETE behavior are verified. No DELETE request, server edit, or deployment was performed.
+- [ ] Search Console 권한 후속: 현재 Aside의 Google 세션에서 `https://delight0517.github.io/` 속성에 “이 속성에 액세스할 수 없음”이 표시됨. 기존 속성·계정을 변경하지 않고 중단. 실제 노출·클릭 보고서는 권한 있는 계정에서 재확인.
+- [ ] 네이버 홍보 발행 후속: `PostWriteForm.naver?blogId=delight0517`에서 스마트에디터와 제목 영역은 열렸으나 본문 입력부가 확인되지 않았고, 브라우저 탭이 다른 Aside 작업 소유로 표시됨. 기존 홍보 초안은 그대로 두고 게시하지 않음. 소유 작업의 탭을 건드리지 않는 별도 브라우저 세션에서 작성·공개·검색 허용을 확인한 뒤 이어감.
+
+## Project execution card — Software Tutor app archive entry (2026-10-29)
+- Project ID/type: `delight0517.github.io` / public app and web portfolio.
+- Canonical root/source: `C:\Users\delig\Documents\Codex\2026-10-27\windows-https-github-com-delight0517-ue\work\delight0517.github.io`; `origin/main` SHA `b0c60235d871ad1ca1c9b339cb283253c8c09c54`, branch main. Main was fast-forwarded from `88fed41`; the checked-out feature branch had the same tree as origin/main and remains untouched.
+- Objective: add a single Software Tutor portfolio card linking to the public product page and its verified actual Windows QA screenshot; preserve existing archive entries and translations.
+- Allowed QA/publish target: this static GitHub Pages portfolio repository and its configured Pages workflow. User explicitly requested public publication and app-portfolio inclusion.
+- Dependencies: product marketing Site `appgprj_6ae3187a42048191aa50604e9217a766` at `https://software-tutor-early-access-1029.rogan2534.chatgpt.site`; approved isolated QA screenshot; no app source dependency copied.
+- Excluded: Software Tutor app source/runtime/install, user app account, microphone, Mac source, other portfolio sites, user data and credentials. Installer is not currently released; card must say prelaunch and link only to the introduction page.
+- State/permissions: repo clean before this card; no personal data; image contains synthetic QA provider labels. GitHub push/Pages deployment is explicitly within the request; no signing/elevation.
+- Delta-first scope: edit root `index.html`, add `previews/software-tutor-window.png`, and update this TODO. No broad portfolio rebuild or edits to other project records.
+
+## 2026-10-30 — Only Chat public source and portfolio entry
+
+- Project ID/type: `only-chat-windows` Windows Electron desktop app (source release) and `delight0517.github.io` public app portfolio.
+- Canonical source/version: Only Chat release snapshot derived from Windows source commit `d6b4a9ae3bceaaff132e122a2194f765365a779c`, app 1.0.5; curated release repo `delight0517/only-chat`. Portfolio canonical remote `https://github.com/delight0517/delight0517.github.io`, branch `main`, base `26b2ca7042ae673dda1880dcb527a9ba06e3ed61`.
+- Objective: publicly distribute the Only Chat source and introduce it in the existing app-development portfolio.
+- Allowed QA and publication: static/source validation, synthetic tests, GitHub repository `delight0517/only-chat`, and this portfolio's GitHub Pages `main` branch. No Only Chat or 3F live process changes.
+- Included: Windows source, lockfile/runtime dependencies, required SIWC SDK output and third-party notices; optional 3F bridge documentation; five-language portfolio card and product icon.
+- Excluded: active canonical Only Chat/3F working-tree edits, 3F source/binaries/license, local user data, credentials, release installer, social-account posts, and all unrelated portfolio work.
+- License boundary: original Only Chat source has MIT; bundled Sign in with ChatGPT DevKit has separate noncommercial terms. Full bundle is mixed-license. 3F is independent optional software, not included or required for base app use.
+- Verification: fresh source snapshot `npm ci` followed by `npm test` passed; `npm pack --dry-run` contained SDK runtime and notices (259 entries, 2.27 MB unpacked); portfolio inline JavaScript parsed and all five locales contain Only Chat detail/label. Browser/UI visual and packaged installer verification were not performed.
+- Delta: one new Only Chat portfolio record and icon; no changes to `data/apps.json` (App Store release tracker), sitemap, other cards, or separate Launchmate Site.
+
+## Execution card — Only Chat product page extension (2026-10-30)
+
+- Project ID/type: `delight0517.github.io`, public personal app portfolio / static GitHub Pages site.
+- Canonical root/version: this checkout of `https://github.com/delight0517/delight0517.github.io`, branch `main`, head `f77112a1530e059f2072eb5d3d4ba023ebdcf484`; current public source release `https://github.com/delight0517/only-chat/releases/tag/source-1.0.5`.
+- Objective/focus: complement the Only Chat archive card with a first-party detail page covering source status, setup, 3F optionality and exact mixed-license scope.
+- Allowed QA/publish target: this portfolio repo and its existing GitHub Pages deployment; static checks and anonymous public HTTP after push.
+- Dependencies: Only Chat source release README, package and license notices, public icon; portfolio shell and SEO conventions.
+- Excluded: Only Chat canonical/active working source, all 3F source/binaries, any installer/binary promise, personal account posts, other sites/apps/data.
+- Permissions: authenticated GitHub push is covered by the user's explicit request to promote Only Chat in the portfolio. No sign-in, external tool credentials, UI launch or signing needed.
+- Preserve: existing cards, analytics, language routing, sitemap entries; only add the new product page, point its card to the page plus source link, add sitemap/noscript discovery, and checkpoint TODO.
