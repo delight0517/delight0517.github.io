@@ -1,0 +1,400 @@
+{
+  "checkedAt": "2026-10-03",
+  "scope": "app development acquisition; no private customer data",
+  "gsc": [
+    {
+      "key": "demand_final_0",
+      "data": {
+        "siteUrl": "https://delight0517.github.io/",
+        "startDate": "2026-09-03",
+        "endDate": "2026-09-29",
+        "dimensions": [],
+        "searchType": "web",
+        "rowCount": 1,
+        "rows": [
+          {
+            "keys": [],
+            "clicks": 3,
+            "impressions": 88,
+            "ctr": 3.4090909090909087,
+            "position": 6.5
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "offset": 0,
+          "returned": 1,
+          "hasMore": false,
+          "note": "Showing all 1 rows."
+        },
+        "dataSource": "api",
+        "settledThrough": "2026-09-29",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-09-30",
+          "settledThrough": "2026-09-29",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-09-23",
+            "endDate": "2026-10-02",
+            "dataState": "all"
+          }
+        }
+      }
+    },
+    {
+      "key": "demand_extra_0",
+      "data": {
+        "siteUrl": "https://delight0517.github.io/",
+        "startDate": "2026-09-03",
+        "endDate": "2026-09-29",
+        "dimensions": [
+          "country"
+        ],
+        "searchType": "web",
+        "rowCount": 11,
+        "rows": [
+          {
+            "keys": [
+              "kor"
+            ],
+            "clicks": 3,
+            "impressions": 75,
+            "ctr": 4,
+            "position": 5
+          },
+          {
+            "keys": [
+              "can"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 7
+          },
+          {
+            "keys": [
+              "deu"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8
+          },
+          {
+            "keys": [
+              "idn"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "keys": [
+              "ind"
+            ],
+            "clicks": 0,
+            "impressions": 2,
+            "ctr": 0,
+            "position": 8.5
+          },
+          {
+            "keys": [
+              "irn"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "keys": [
+              "per"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 9
+          },
+          {
+            "keys": [
+              "pol"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 6
+          },
+          {
+            "keys": [
+              "rus"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 4
+          },
+          {
+            "keys": [
+              "swe"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 14
+          },
+          {
+            "keys": [
+              "usa"
+            ],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 99
+          }
+        ],
+        "pagination": {
+          "limit": 100,
+          "offset": 0,
+          "returned": 11,
+          "hasMore": false,
+          "note": "Showing all 11 rows."
+        },
+        "dataSource": "api",
+        "settledThrough": "2026-09-29",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-09-30",
+          "settledThrough": "2026-09-29",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-09-23",
+            "endDate": "2026-10-02",
+            "dataState": "all"
+          }
+        }
+      }
+    },
+    {
+      "key": "demand_extra_1",
+      "data": {
+        "siteUrl": "https://delight0517.github.io/",
+        "startDate": "2026-09-03",
+        "endDate": "2026-09-29",
+        "dimensions": [],
+        "searchType": "web",
+        "rowCount": 1,
+        "rows": [
+          {
+            "keys": [],
+            "clicks": 0,
+            "impressions": 1,
+            "ctr": 0,
+            "position": 8
+          }
+        ],
+        "pagination": {
+          "limit": 10,
+          "offset": 0,
+          "returned": 1,
+          "hasMore": false,
+          "note": "Showing all 1 rows."
+        },
+        "dataSource": "api",
+        "settledThrough": "2026-09-29",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-09-30",
+          "settledThrough": "2026-09-29",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-09-23",
+            "endDate": "2026-10-02",
+            "dataState": "all"
+          }
+        }
+      }
+    },
+    {
+      "key": "demand_step_1",
+      "data": {
+        "siteUrl": "https://delight0517.github.io/",
+        "startDate": "2026-09-03",
+        "endDate": "2026-09-30",
+        "dimensions": [
+          "country"
+        ],
+        "searchType": "web",
+        "rowCount": 0,
+        "rows": [],
+        "pagination": {
+          "limit": 100,
+          "offset": 0,
+          "returned": 0,
+          "hasMore": false,
+          "note": "No rows matched."
+        },
+        "dataSource": "api",
+        "settledThrough": "2026-09-29",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-09-30",
+          "settledThrough": "2026-09-29",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-09-23",
+            "endDate": "2026-10-02",
+            "dataState": "all"
+          }
+        }
+      }
+    },
+    {
+      "key": "demand_step_2",
+      "data": {
+        "siteUrl": "https://delight0517.github.io/",
+        "startDate": "2026-09-03",
+        "endDate": "2026-09-30",
+        "dimensions": [
+          "query"
+        ],
+        "searchType": "web",
+        "rowCount": 0,
+        "rows": [],
+        "pagination": {
+          "limit": 100,
+          "offset": 0,
+          "returned": 0,
+          "hasMore": false,
+          "note": "No rows matched."
+        },
+        "dataSource": "api",
+        "settledThrough": "2026-09-29",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-09-30",
+          "settledThrough": "2026-09-29",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-09-23",
+            "endDate": "2026-10-02",
+            "dataState": "all"
+          }
+        }
+      }
+    },
+    {
+      "key": "demand_extra_2",
+      "data": {
+        "siteUrl": "https://launchmate-app-builders.rogan2534.chatgpt.site/",
+        "startDate": "2026-09-03",
+        "endDate": "2026-09-29",
+        "dimensions": [
+          "country"
+        ],
+        "searchType": "web",
+        "rowCount": 0,
+        "rows": [],
+        "pagination": {
+          "limit": 30,
+          "offset": 0,
+          "returned": 0,
+          "hasMore": false,
+          "note": "No rows matched."
+        },
+        "dataSource": "api",
+        "settledThrough": "2026-09-29",
+        "dataMaturity": {
+          "firstIncompleteDate": "2026-09-30",
+          "settledThrough": "2026-09-29",
+          "dateBasis": "America/Los_Angeles",
+          "source": "gsc-api-metadata",
+          "probe": {
+            "searchType": "web",
+            "startDate": "2026-09-23",
+            "endDate": "2026-10-02",
+            "dataState": "all"
+          }
+        }
+      }
+    }
+  ],
+  "publicRequestSample": [
+    {
+      "url": "https://www.wishket.com/project/158894/",
+      "title": "룸형 주점 태블릿 주문·소통 시스템 구축",
+      "status": "open",
+      "summary": "프라이빗 매칭 PRIME·PRO·BOOST 파트너에게만 공개되는 비공개 프로젝트입니다. 모집 중 NEW 룸형 주점 태블릿 주문·소통 시스템 구축 예상 금액 40,000,000원 예상 기간 120일 개발 · 디자인 · 기획 웹 외 1개 기타(내부 시스템) 외 1개 외주 서울특별시 서초구 · 등록일자 2026.10.02."
+    },
+    {
+      "url": "https://www.wishket.com/project/158808/",
+      "title": "외식업 프랜차이즈 POS 주문·판매 데이터 수집 및 통합 관리 시스템 구축",
+      "status": "open",
+      "summary": "프라이빗 매칭 PRIME·PRO·BOOST 파트너에게만 공개되는 비공개 프로젝트입니다. 모집 중 외식업 프랜차이즈 POS 주문·판매 데이터 수집 및 통합 관리 시스템 구축 예상 금액 20,000,000원 예상 기간 45일 개발 웹 외 1개 업무자동화ㆍRPA 외 1개 외주 API연동 backend C# Database database설계 MSSQL .Net Rest api SQL Windows Windows Service 서울특별시 구로구 · 등록일자 2026.09.30."
+    },
+    {
+      "url": "https://www.wishket.com/project/158824/",
+      "title": "사내 통합 업무 운영 워크스페이스 구축 (노션 등 협업툴 활용)",
+      "status": "open",
+      "summary": "모집 중 사내 통합 업무 운영 워크스페이스 구축 (노션 등 협업툴 활용) 예상 금액 5,000,000원 예상 기간 30일 개발 · 디자인 · 기획 PC 프로그램 GW(그룹웨어) 외주 Notion 인천광역시 서구 · 등록일자 2026.09.30."
+    },
+    {
+      "url": "https://www.wishket.com/project/158558/",
+      "title": "시멘트 제조 협회 통계시스템 웹 개편",
+      "status": "open",
+      "summary": "프라이빗 매칭 PRIME·PRO·BOOST 파트너에게만 공개되는 비공개 프로젝트입니다. 모집 중 시멘트 제조 협회 통계시스템 웹 개편 예상 금액 75,000,000원 예상 기간 150일 개발 · 디자인 · 기획 웹 통계ㆍ대시보드 외 2개 외주 Docker Java React SQL 서울특별시 강남구 · 등록일자 2026.09.22."
+    },
+    {
+      "url": "https://www.wishket.com/project/158615/",
+      "title": "Java 기반 경비청구 시스템과 SAP ERP(FI) 간 연동 인터페이스 구축",
+      "status": "open",
+      "summary": "프라이빗 매칭 PRIME·PRO·BOOST 파트너에게만 공개되는 비공개 프로젝트입니다. 모집 중 Java 기반 경비청구 시스템과 SAP ERP(FI) 간 연동 인터페이스 구축 예상 금액 25,000,000원 예상 기간 60일 개발 · 디자인 기타 ERP 전사자원관리 외 1개 외주 SAP ABAP SAP RFC SAP 연동 서울특별시 구로구 · 등록일자 2026.09.21."
+    },
+    {
+      "url": "https://www.wishket.com/project/157822/",
+      "title": "ERP·그룹웨어 연동 발주 자동화 시스템 구축(이카운트 + 하이웍스)",
+      "status": "closed",
+      "summary": "모집 마감 ERP·그룹웨어 연동 발주 자동화 시스템 구축(이카운트 + 하이웍스) 예상 금액 협의 후 결정 예상 기간 90일 개발 · 기획 웹 업무자동화ㆍRPA 외 1개 외주 서울특별시 금천구 · 등록일자 2026.09.21."
+    },
+    {
+      "url": "https://www.wishket.com/project/158573/",
+      "title": "방문자 출입·공사 안전관리 통합 웹 플랫폼 구축",
+      "status": "closed",
+      "summary": "프라이빗 매칭 PRIME·PRO·BOOST 파트너에게만 공개되는 비공개 프로젝트입니다. 모집 마감 방문자 출입·공사 안전관리 통합 웹 플랫폼 구축 예상 금액 100,000,000원 예상 기간 150일 개발 · 디자인 · 기획 웹 SaaSㆍ솔루션 외 2개 외주 충청북도 청주시 청원구 · 등록일자 2026.09.22."
+    },
+    {
+      "url": "https://www.wishket.com/project/158815/",
+      "title": "AI 코딩으로 제작된 웹서비스 보안 점검 및 안정화 고도화",
+      "status": "closed",
+      "summary": "모집 마감 AI 코딩으로 제작된 웹서비스 보안 점검 및 안정화 고도화 예상 금액 3,000,000원 예상 기간 14일 개발 웹 데이터 분석ㆍBI 외 2개 외주 충청남도 천안시 동남구 · 등록일자 2026.09.30."
+    },
+    {
+      "url": "https://www.wishket.com/project/158508/",
+      "title": "희망이음 회계 수기 입력 자동화 시스템 개발",
+      "status": "closed",
+      "summary": "모집 마감 희망이음 회계 수기 입력 자동화 시스템 개발 예상 금액 8,000,000원 예상 기간 50일 개발 웹 외 1개 업무자동화ㆍRPA 외 1개 외주 서울특별시 강남구 · 등록일자 2026.09.16."
+    },
+    {
+      "url": "https://www.wishket.com/project/158507/",
+      "title": "외식업 프랜차이즈 POS 주문·판매 데이터 수집 및 통합 관리 시스템 구축",
+      "status": "closed",
+      "summary": "프라이빗 매칭 PRIME·PRO·BOOST 파트너에게만 공개되는 비공개 프로젝트입니다. 모집 마감 외식업 프랜차이즈 POS 주문·판매 데이터 수집 및 통합 관리 시스템 구축 예상 금액 20,000,000원 예상 기간 60일 개발 웹 외 1개 업무자동화ㆍRPA 외 1개 외주 API연동 backend C# Database database설계 MSSQL .Net Rest api SQL Windows Windows Service 서울특별시 구로구 · 등록일자 2026.09.16."
+    }
+  ],
+  "consentedAnalytics": {
+    "days": 30,
+    "pageViews": 0,
+    "uniqueVisitors": 0,
+    "totalEvents": 0,
+    "countries": {},
+    "regions": {},
+    "sources": {},
+    "actualInboxInquiries": "not_checked"
+  }
+}

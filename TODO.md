@@ -40,22 +40,27 @@
 - [x] Build 36 (2026-09-26, 저장소 README): GitHub 저장소 설명에서 현재 포트폴리오와 무관한 세콤·AI 자동화 검색 설계와 즉시 색인을 암시하는 문장을 제거. 3D 아카이브·제작/기획·팝업 안내·문의 링크로 갱신하고 저장소 페이지 HTTP 200 및 공개 raw README 내용을 확인. 이 수정은 저장소 README에만 적용되어 GitHub Pages 사이트 HTML은 Build 35 그대로.
 - [x] Build 37 (2026-09-26): 홈페이지 스플래시 대기 1,150ms→250ms, 인트로 대기 950ms→260ms, 닫힘 대기 900ms→260ms로 줄여 3D 연출을 유지하면서 첫 화면 지연을 단축. 이미지 로딩은 계속 뒤에서 진행. Commit `087dd9e`, Pages run `36188905550` 및 SEO/IndexNow run `36188906737` 성공. 공개 HTML HTTP 200에서 새 타이머 값을 확인하고 1280×720 데스크톱 화면에서 아카이브와 문의·서비스·팝업 링크를 확인. 390×844 iPhone 13 브라우저 에뮬레이션에서도 문서 가로 폭 390px, 세 CTA 모두 한 줄에 44px 높이로 화면 안에 표시되고, DOMContentLoaded 약 1.6초 시점에 인트로가 끝나 본문이 보임을 확인. JavaScript 페이지 오류 없음. 실기기 검증은 미실시.
 - [x] Build 38 (2026-09-26): Notion 최신 프로젝트 목록의 ScholarshipCloud 링크가 기존 `ScholarCloud Jobs` 카드와 같은 URL임을 확인. 공개 페이지는 장학금 검색·대학생 아르바이트 흐름을 함께 보여 주므로 카드 설명을 두 기능에 맞추고 JavaScript 비활성 상태용 직접 링크를 추가. Commit `adc7db0`; Pages workflow `36191756117` 성공, SEO/IndexNow workflow `36191756632` 성공 및 사이트맵 13개 URL HTTP 200 접수. 공개 홈페이지 HTTP 200에서 카드와 정적 링크 반영, 연결된 프로젝트 URL도 HTTP 200 확인. 실제 Google 색인·순위 변화는 별도 미확인.
-- [ ] Build 39 (2026-09-26): 현재 Search Console 세션에서 기존 홈페이지 속성 접근이 거부됐으나 새 URL-prefix 속성을 추가하고, Google이 제공한 공식 HTML-tag 확인 메타를 홈페이지 `<head>`에 넣음. 배포 후 메타 태그를 공개 응답에서 확인하고 Search Console 소유권 검증을 완료할 때까지 대기.
+- [x] Build 39 (2026-09-26): 현재 Search Console 세션에서 기존 홈페이지 속성 접근이 거부됐으나 새 URL-prefix 속성을 추가하고, Google이 제공한 공식 HTML-tag 확인 메타를 홈페이지 `<head>`에 넣음. Pages run `36193173673` 성공, 공개 홈페이지 HTTP 200 및 확인 메타 응답 확인, Search Console에서 `https://delight0517.github.io/` 소유권 검증 성공.
+- [x] Build 40 (2026-09-26): 프로젝트 목록에서 '웹사이트' 필터를 선택해도 카드의 CSS `display:block`이 `hidden` 속성을 덮어써 앱 카드까지 보이는 문제를 `.grid-card[hidden]{display:none}`로 수정. 커밋 `5871eef`, GitHub Pages run `36196936774` 배포 성공. 공개본에서 모바일 390×844 웹 필터(웹 25·앱 0, 문서 너비 390px)와 데스크톱 1312×899 웹 필터(웹 25·앱 0), 앱 필터(앱 11·웹 0)를 확인. 두 화면 모두 가로 넘침 없음.
+- [x] Build 41 (2026-09-26): 검색 결과와 공유 미리보기에서 포트폴리오의 3D 전시 형태와 외주 문의 내용을 더 빠르게 파악하도록 홈페이지 title·description·Open Graph·CollectionPage 정보를 한 문구로 정리. Commit `0ff24f5`, GitHub Pages run `36198375661` 및 SEO/IndexNow run `36198376415` 성공. 공개 HTML HTTP 200에서 변경된 메타데이터 확인. Search Console에서 새 내용의 실시간 검사와 홈페이지 색인 요청 접수를 확인(우선순위 크롤링 대기열); 실제 재크롤링·검색 결과 반영은 대기 중.
+- [x] Build 42 (2026-09-26): 웹사이트·앱 기획 서비스 페이지에 고객이 목표·대상·범위·일정/예산을 정리해 이메일 또는 카카오톡으로 직접 보낼 문의 초안을 추가. 서버 저장 없이 작성 중 브라우저에서만 처리. Commit `76ca8c2`, GitHub Pages run `36198888695` 및 SEO/IndexNow run `36198888888` 성공. 공개 페이지 HTTP 200 및 문의 폼 노출 확인; 라이브 양식 작성·초안 생성·메일·카카오 연결 확인. Chrome 런타임에서 모바일 390×844는 문서 폭 390px·단일 열, 각 주요 입력/버튼 높이 48px 이상이며 가로 넘침 없음; 데스크톱 1280×800은 2열·문서 폭 1280px로 확인. Search Console 실시간 URL 테스트 통과 후 색인 요청이 우선순위 크롤링 대기열에 접수됨. 실제 재크롤·검색 반영과 문의 전환은 미확인.
+- [x] Build 43 (2026-09-26): 런칭메이트 공개 제안(Sites v41)과 아카이브 Launchmate 카드 설명을 일치시켜 앱 제작 35,000원부터·상담 전화 없이 신청서·범위/비용 합의 후 3일 프로토타입 목표·양대 스토어 출시 준비를 안내. Commit `18b4d33`; GitHub Pages run `36207810156`, SEO/IndexNow run `36207811086` 성공. 공개 홈페이지 HTTP 200에서 새 문구 확인. 검색 클릭·문의 전환 증가는 미확인.
 - [x] 2026-09-26 아카이브 30개 외부·내부 프로젝트 링크를 일반 GET으로 확인해 모두 HTTP 200. ROOMNOW가 HEAD 요청에서만 404를 반환한 최초 점검은 오탐이며, 실제 페이지 GET은 200으로 확인.
 - [x] 2026-09-26 Search Console 후속: `https://delight0517.github.io/releasepilot-reports/about/` URL 검사에서 Google 색인 등록 상태를 확인하고, 프로필 변경분의 우선 크롤링 요청 접수 완료. 검색 결과 반영 시점·유입 효과는 미확인.
 - [x] 2026-09-26 Google Search Console URL 검사: `popup-store-planning.html`은 아직 Google에 알려지지 않았고 검사 보고서에 감지된 사이트맵·참조 페이지가 없었음. 실제 URL 테스트는 “URL을 Google에 등록할 수 있음”, 색인 요청은 우선 크롤링 대기열에 접수됨. 실제 색인은 미확인.
 - [ ] Search Console 후속: 기본 sitemap 제출 목록은 `가져올 수 없음`/발견 0으로 남아 있음. 2026-09-26 재확인에서 공개 XML은 `application/xml`·HTTP 200, URL 실시간 검사에서 Google 검사 도구 크롤링 허용 `예`·페이지 가져오기 `성공`을 확인. 보고서와 실시간 결과가 달라 원인/보고서 갱신은 미확인. 기존 사이트맵을 한 번 재제출했지만 보고서는 이전 상태를 표시함. 추가 재제출 없이 보고서 갱신을 추적.
 - [ ] 2026-09-26 Search Console URL 검사: `/web-app-planning.html`은 `URL이 Google에 등록되어 있음`; `/popup-store-planning.html`은 `크롤링됨 - 현재 색인이 생성되지 않음`으로 확인(최근 크롤링 2026-09-26, Googlebot 스마트폰, 가져오기 성공·색인 허용). 팝업 페이지에서는 감지된 사이트맵·참조 페이지가 없다고 보고함. Build 33 공개 후 URL 색인 요청이 우선순위 크롤링 대기열에 접수됨. 실제 색인·검색 반영은 미확인; 보고서가 갱신되면 확인하고 반복 요청하지 않음.
+- [x] 2026-09-26 06:54 KST Search Console 재확인: 현재 로그인 계정에서 URL-prefix 속성에 접근 가능. `/popup-store-planning.html` 색인 보고서는 여전히 `크롤링됨 - 현재 색인이 생성되지 않음`이며 마지막 크롤링은 03:43, 감지된 사이트맵·참조 페이지는 없음. 실시간 URL 테스트는 `URL을 Google에 등록할 수 있음`·개선사항 없음으로 통과. 05:51 기존 색인 요청 접수가 기록돼 있으므로 반복 요청하지 않음; 재크롤·실제 색인은 미확인.
 - [ ] 네이버 검색 후속: 2026-09-26 `site:delight0517.github.io` 검색 표본은 결과 없음. 기존 IndexNow 자동 전송은 사이트맵 13개 URL에 HTTP 200 접수를 확인했고 네이버 공식 가이드도 IndexNow 지원을 안내하지만, 검색 반영은 미확인. Search Advisor는 로그인 뒤 서비스 이용 약관 동의를 요구해 동의하지 않고 중단함. 약관 동의 후 소유 확인·진단을 이어갈지 사용자 확인 필요.
 - [x] 2026-09-26 네이버 일반 검색에서 발행한 블로그 글 `앱·웹사이트 포트폴리오를 3D로 둘러보세요 | 김근후`를 제목 검색으로 확인. 검색 결과에 글과 서비스 안내·카카오 문의 링크가 표시됨. 포트폴리오 도메인 자체의 검색 등록·노출이나 방문·문의 증가는 별도 미확인.
 - [ ] 검색 성과 기준선: 2026-09-26에 본 Search Console 보고서는 2026-09-04~23 자료(2클릭·62노출)이고 상위 페이지는 기존 `releasepilot-reports` 문서였다. 아카이브 공개(9/25) 전 자료이므로 신규 아카이브 성과로 간주하지 말고, 데이터가 쌓인 뒤 28일 페이지·검색어 실적을 다시 비교.
-- [ ] 성능 기준선: 2026-09-26 Search Console Core Web Vitals에서 지난 90일 모바일·데스크톱 실제 사용자 데이터가 모두 부족하다고 표시. 무키 PageSpeed Insights API는 HTTP 429를 반환했고 웹 보고서도 측정 점수 대신 로딩 상태로 남아 현재 Lighthouse 점수 미확인. 무료 측정이 다시 가능해지면 같은 두 기기 유형으로 기준선을 기록.
+- [x] 2026-09-26 PageSpeed Insights Lighthouse 13.5 실험실 측정: 최초 모바일 78점/LCP 4.7초, 데스크톱 94점/LCP 1.5초. Build 44 후 86점/3.5초 및 99점/0.8초, Build 45 후 87점/3.3초 및 99점/0.8초. 양 측정 모두 접근성·SEO 100점. 최신 보고서: https://pagespeed.web.dev/analysis/https-delight0517-github-io/2kz5vjgnf6?form_factor=mobile. Search Console 실제 사용자(Core Web Vitals) 데이터는 여전히 부족하며 Lighthouse 실험실 점수와 혼동하지 않음.
 - [x] 2026-09-26 공개 상태 재확인: 홈페이지, 웹·앱 기획 페이지, 팝업스토어 기획 페이지, `robots.txt`, 루트 `sitemap.xml`, 최근 네이버 블로그 홍보글이 모두 HTTP 200. `robots.txt`는 전체 허용과 루트 사이트맵 주소를 선언하며, 사이트맵에는 팝업 기획 페이지가 포함됨. 이는 공개 응답 확인이며 Google 사이트맵 처리·색인 또는 방문 유입 증거는 아님.
 - [x] 2026-09-26 Search Console 사이트맵 진단 후속: 실시간 URL 검사에서 `https://delight0517.github.io/sitemap.xml`은 Google 검사 도구 스마트폰이 크롤링 허용 `예`, 페이지 가져오기 `성공`, 색인 허용 `예`로 확인. 별도 Googlebot User-Agent GET도 HTTP 200·`application/xml`; XML 파싱 결과 루트 `urlset`, 고유 URL 13개, 전부 같은 호스트, 팝업 안내 URL 포함. 그래도 제출된 사이트맵 보고서는 `사이트맵을 읽을 수 없음`·발견 0이고 구체 원인을 표시하지 않음. 기존 2026-09-26 제출을 반복하지 않고 보고서 갱신을 기다림.
 - [x] 2026-09-26 Build 35 후 팝업 안내 URL 재검사: Search Console 실시간 테스트(오전 5:39)에서 페이지를 HTTP 200 `text/html`로 가져오고 `URL을 Google에 등록할 수 있음`을 확인. 기존 색인 데이터는 여전히 `크롤링됨 - 현재 색인이 생성되지 않음`(최근 크롤링 오전 3:43), 감지된 참조 페이지·사이트맵 없음으로 남아 있음. 실시간 테스트 성공은 색인 완료가 아니며, 기존 요청이 접수된 상태라 새 색인 요청은 반복하지 않음.
 - [x] 2026-09-26 마케터 후속 점검: Googlebot 요청으로 `/sitemap.xml` HTTP 200·`application/xml`·유효 XML·13개 URL을 확인했고, sitemap 내 URL 전체도 HTTP 200. Search Console은 `/sitemap.xml`을 `가져올 수 없음`·발견 0으로 계속 표시하지만 URL 검사 실시간 테스트(오전 5:50:59)는 크롤링 허용·페이지 가져오기 성공·색인 허용을 확인. 홈페이지는 Google 색인 등록 상태. 팝업 안내는 최근 크롤링(오전 3:43)에서 미색인 상태이고 그 뒤 홈페이지 직접 링크가 추가됐으므로, 페이지 실시간 테스트(오전 5:51) 통과 후 색인 요청을 다시 제출해 우선 크롤링 대기열 접수를 확인. 실제 재크롤·색인은 미확인; sitemap은 오류 원인이 보이지 않아 재제출하지 않음.
 - [x] 2026-09-26 Search Console 추가 진단: 직접 조치 보고서는 `감지된 문제 없음`, 보안 문제 보고서도 `감지된 문제 없음`. sitemap fetch 실패의 원인은 Search Console 현재 화면과 URL 검사 결과만으로 확인되지 않음. 공개 응답·XML 형식·로봇 허용·수동 조치·보안 제한은 배제됨; Google의 sitemap 처리 갱신을 확인할 때까지 동일 파일을 다시 제출하지 않음.
-- [ ] 네이버 검색 등록: 로그인 계정으로 Search Advisor에 들어가면 이용 약관 동의 화면이 나오며, 아직 동의하지 않아 포트폴리오 사이트 등록·소유 확인·진단은 미완료. IndexNow 키는 이미 공개 저장소에 있고 13개 사이트맵 URL 전송이 HTTP 200으로 접수됨. 새 페이지 반영은 보장되지 않음.
+- [ ] 네이버 검색 등록: 2026-09-26 현재 서치어드바이저는 로그인 화면이며 사이트 등록·소유 확인은 미완료. 기존 확인에서 이용 약관 동의 단계도 확인됨. Search Advisor 계정에 직접 로그인하고 약관에 동의한 뒤 이어서 사이트 등록·소유 확인·사이트맵 제출 진행; 동의는 사용자 본인이 처리.
 - [x] 사용자 피드백: 이 Mac의 김근후 앱·웹·기획 포트폴리오 검색 노출 및 홍보 담당을 `portfolio-marketer` 스킬로 고정. 향후 이 포트폴리오 작업에서 우선 적용하고, 게시 초안과 실제 발행·검색 노출을 구분.
 - [x] 사용자 피드백: 포트폴리오 마케팅 담당 이름은 `마케터`; 진행 시간을 줄이고 검색 노출과 고객 발견에 먼저 집중.
 - [x] 2026-09-26 실서비스 데스크톱 확인: 공개 홈페이지가 1280×720에서 렌더링되고, 접근성 트리에서 프로젝트 32개·문의·서비스 링크를 확인.
@@ -84,6 +89,7 @@
 
 - [x] 2026-09-26 Search Console 후속: `/sitemap.xml` 실시간 테스트에서 URL 등록 가능, 크롤링 허용 `예`, 페이지 가져오기 `성공`, 색인 허용 `예` 확인. 이전부터 “가져올 수 없음”으로 보이던 기존 사이트맵을 한 번 재제출했고 Search Console의 “사이트맵이 제출됨” 접수를 확인. 직후 보고서에는 이전 상태와 발견 0건이 남아 있어 Google의 사이트맵 처리·발견·검색 색인은 미확인. 앞서 공개 XML은 HTTP 200·유효 XML로 확인.
 - [x] 2026-09-26 Search Console 사이트맵 상세 행에서도 원인은 구체화되지 않고 `사이트맵을 읽을 수 없음`만 표시됨. 현재 공개 루트 사이트맵은 13개 URL의 유효 XML·HTTP 200이고 포함된 URL 전체가 HTTP 200으로 응답함. 같은 sitemap 재제출은 하지 않음.
+- [x] 2026-09-26 07:19 KST Search Console 재확인: URL-prefix 속성이 열리고 `/sitemap.xml` 상세는 마지막 읽음 2026-09-26, 발견 페이지 0, `사이트맵을 읽을 수 없음`으로 표시. 이번 확인의 Googlebot User-Agent GET은 HTTP 200·`application/xml`, XML 파싱은 URL 13개. 대시보드는 구체 실패 원인을 보이지 않아 같은 사이트맵은 재제출하지 않음.
 
 - 앱과 웹사이트 개발 기록을 한곳에 전시하는 아카이브를 만든다.
 - 구글 검색에서 발견될 가능성을 높이고, 김근후에게 웹사이트 제작·기획·팝업스토어 기획 외주를 맡기고 싶게 만든다.
@@ -98,6 +104,7 @@
 - [x] 2026-09-26: 사용자 요청에 따라 Mac 포트폴리오 마케팅 담당 스킬의 표시 이름을 `마케터`로 맞추고 기본 실행 문구를 빠른 검색 노출·프로젝트 발견·의뢰 유입과 TODO 기록 중심으로 갱신. 스킬 전용 UI 프롬프트도 반영.
 - [x] 2026-09-26: `$marketer`가 `$portfolio-marketer`를 통해 이 저장소, Notion 자료, Search Console, 게시 채널별 발행 전 확인을 맡도록 로컬 스킬에 작업 경로를 고정. Mac 마케팅 요청은 이 담당 규칙을 기본으로 사용.
 - [x] 2026-09-26 사용자 재요청: Mac 기본 마케팅 담당 표시명을 `마케터`로 재확인하고, 일반 `$marketer`의 자동 적용 조건과 김근후 전용 `$portfolio-marketer` 연결을 강화. 기본 실행 프롬프트를 한국어·빠른 검색/고객 발견·TODO 기록 기준으로 맞춤. 기존 스킬을 보강한 설정 변경이며 웹사이트 Build나 배포는 발생하지 않음.
+- [x] 2026-09-26 사용자 피드백: 마케팅 작업이 오래 걸리지 않도록 두 스킬에 빠른 기본 경로를 명시함. 관련 TODO와 필요한 근거만 한 번 확인하고, 중복 감사·긴 계획·불필요한 대기는 생략해 가장 효과 큰 허가된 조치를 끝낸 뒤 결과를 바로 보고. 웹사이트 소스·배포는 변경하지 않음.
 
 ## 자료 연동 메모
 
@@ -110,6 +117,10 @@
 2026-09-26 재확인: 전달받은 Notion 앱 디렉터리는 공개 브라우저에서 정상 표시됐지만 Notion MCP 검색은 `ai_search plan_required`, 기본 검색 결과 없음, 직접 fetch는 `object_not_found`였다. 브라우저에서 확인한 고유 외부 프로젝트 링크 11개는 기존 3D 아카이브와 일치했고, `오늘의 산책` 페이지는 GIL 주소, `자동 취업` 페이지는 ApplyPilot 주소를 연결한다. 소개 페이지는 ArtStation·Linktree·Brunch 주소를 노출하지만 새 앱·웹 사례의 목표·역할·성과는 확인되지 않았다. 공개 연락처의 카카오 오픈채팅은 정상 열리는 김근후 프로필로 확인해 Build 14 문의 링크에 반영했다. 사이트의 기존 Gmail과 Notion 연락처 페이지의 다른 이메일은 불일치하므로 변경하지 않고 선호 주소 확인을 TODO에 남겼다. `No access` 하위 페이지는 내용 근거로 쓰지 않는다.
 
 2026-09-26 최신 Notion 앱 목록 재확인: `ScholarshipCloud장학금 AI로 찾기` 링크는 아카이브에 이미 있는 `https://delight0517.github.io/scholarshipcloud-demo/`와 일치. 공개 페이지 HTTP 200, canonical은 위 주소지만 `<title>`은 `ScholarCloud Jobs - 알바 자동지원 관리 서비스`, Open Graph 제목은 `장학금 AI로 찾기 | 대학교·대학원 장학금 검색`, H1은 장학금과 아르바이트를 구분해 소개함. 포트폴리오에서는 기존 카드명을 유지하고 두 검색 흐름이 함께 보이도록 설명을 갱신; 원 프로젝트의 SEO·공유 메타데이터 불일치는 별도 소스에서 확인 후 수정 필요.
+
+2026-09-26 07:04 KST 전달받은 Notion 앱 디렉터리 확인: MCP fetch는 `object_not_found`였지만 로그인된 브라우저에서 원본 페이지는 열림. 현재 보이는 공개 외부 프로젝트 주소는 포트폴리오의 기존 카드와 일치했고 추가할 새 공개 항목은 발견하지 못함. 자동 동기화는 아직 구성하지 않았으며, 새 자료는 공개 여부·URL·중복을 확인해 수동 반영.
+
+2026-09-26 07:23 KST 재확인: 정확한 Notion 앱 디렉터리 링크는 브라우저에서 열렸고 공개 프로젝트 주소들이 현재 아카이브 카드와 일치했다. Notion MCP는 같은 계정으로 인증됐지만 검색 결과가 비어 있고 해당 페이지 fetch는 `object_not_found`; 자동 동기화 접근은 여전히 확인되지 않음. 공개 URL을 더 추가하지 않음.
 
 ## 2026-09-25 Search Console 관찰값
 
@@ -153,33 +164,234 @@ https://delight0517.github.io/
 
 - LinkedIn 계정을 열어 확인했으나 로그인 화면이 나와 게시하지 않음. Naver Blog에 위 두 공개 글 게시. 다른 보유 채널은 로그인/권한 확인 후 배포 필요.
 
-### 다음 네이버 블로그 게시 초안
+### 네이버 블로그 게시: 3D 앱·웹 아카이브 사례
 
-- 제목: 홈페이지 제작 맡기기 전, 먼저 정리하면 좋은 5가지
+- 제목: 앱·웹 프로젝트를 3D 아카이브로 전시했습니다 | 김근후
 - 본문:
-  홈페이지 제작을 알아볼 때는 디자인 레퍼런스부터 모으기보다, 사이트가 해야 할 일을 먼저 정하면 상담이 훨씬 수월해집니다.
+  앱과 웹 작업을 링크 목록이 아니라 직접 둘러볼 수 있는 3D 아카이브로 모았습니다.
 
-  1. 누가 사이트를 보게 될까요? 고객, 행사 방문객, 앱 사용자처럼 우선순위가 높은 사람을 정해요.
-  2. 방문자가 사이트에서 무엇을 하길 바라나요? 문의, 예약, 구매, 앱 설치 중 가장 중요한 행동 하나를 골라요.
-  3. 첫 공개에 꼭 필요한 내용은 무엇인가요? 소개, 서비스, 사례, 자주 묻는 질문처럼 지금 필요한 페이지부터 적어요.
-  4. 참고하고 싶은 사이트가 있다면 어떤 점이 좋은가요? 색상보다 정보 순서, 분위기, 모바일 사용 흐름처럼 이유를 함께 적어요.
-  5. 일정과 작업 범위는 어디까지인가요? 직접 준비할 자료와 제작을 맡길 부분을 나누면 첫 버전의 크기를 정하기 좋아요.
+  화면을 움직이며 프로젝트를 살펴보고, 카드를 열면 작업 설명과 공개된 웹사이트·앱 페이지로 이어집니다. 데모가 공개된 프로젝트는 바로 체험할 수 있게 연결했습니다. 모바일과 데스크톱에서도 볼 수 있습니다.
 
-  아직 모든 답이 정해지지 않아도 괜찮습니다. 웹사이트 제작이나 앱·서비스 기획을 고민 중이라면 목표와 첫 공개 범위부터 함께 정리할 수 있어요.
+  수업 알리미, GIL 메뉴링, ROOMNOW 등 여러 작업을 한곳에 모아 두었습니다. 실제 화면과 사용 흐름을 확인하고 싶다면 아래 아카이브에서 둘러보세요.
 
-  작업 아카이브: https://delight0517.github.io/
-  서비스 소개와 문의: https://delight0517.github.io/web-app-planning.html
+  3D 앱·웹 아카이브: https://delight0517.github.io/
+  웹사이트 제작·앱/서비스 기획: https://delight0517.github.io/web-app-planning.html
+  팝업스토어 기획: https://delight0517.github.io/popup-store-planning.html
   카카오톡 문의: https://open.kakao.com/me/rogan_kim
 
-  #홈페이지제작 #웹사이트제작 #서비스기획
-- 상태: 게시용 초안. 2026-09-26 Aside CDP를 복구했으나 네이버 블로그 페이지에서 계정/게시 편집 UI를 확인할 수 없어 발행하지 않음. 게시 후 전체 공개·검색 허용을 확인하기 전까지 초안으로 취급.
+  #앱포트폴리오 #웹사이트제작 #3D웹사이트 #김근후
+- [x] 2026-09-26 네이버 블로그 `delight0517`에 전체 공개·검색 허용으로 게시했고, 기존 홈페이지 제작 체크리스트 글을 실제 3D 앱·웹 아카이브 사례 중심으로 수정 게시. 글쓰기 화면에서 새 제목·본문·포트폴리오/서비스/팝업/카카오 링크와 전체 공개·검색 허용을 확인. 태그는 기존 관련 태그를 포함해 6개. 게시 URL은 유지. 수정 후 네이버 검색에서 제목 질의 결과 첫 페이지 2번째 자연 검색 항목으로 노출됨을 확인(해당 질의·세션 기준). 방문·문의 전환 효과는 미확인.
+- [x] 2026-09-26 07:22 KST 네이버 상업 키워드 `김근후 웹사이트 제작` 검색 결과 첫 페이지에서 새 3D 아카이브 글이 첫 번째 자연 검색 결과, 기존 아카이브 소개 글이 두 번째로 나타남. 단일 질의·세션 결과이며 사이트 방문이나 실제 문의 증가를 뜻하지 않음.
+- 게시 URL: https://blog.naver.com/delight0517/224422879421
 
 ## 2026-09-26 사용자 요청과 마케터 작업 상태
 
+- [x] 후속 요청: 앞으로 맥의 `마케터` 페르소나가 이 포트폴리오의 검색 노출과 고객 홍보를 맡는다. 기존 `$marketer` → `$portfolio-marketer` 자동 연결을 유지하고, 사용자가 이미 허가한 본인 채널 홍보는 채널별 재확인 없이 사실에 맞게 진행한다. 무료·기존 도구 우선, 실제 게시/색인/유입 증거를 구분하고 피드백은 계속 TODO에 기록한다.
+- [x] Google Search Console 재확인: 로그인된 소유 계정에서 홈페이지는 `URL이 Google에 등록되어 있음`. `/sitemap.xml`은 마지막 확인 2026-09-26, 상태 `사이트맵을 읽을 수 없음`, 발견 URL 0. 같은 시점 공개 사이트맵은 HTTP 200·`application/xml`, XML 파싱 성공·13개 URL이며 Googlebot UA 응답도 200이고 주요 홈페이지·서비스·팝업 페이지도 HTTP 200. 원인은 Search Console 화면에 표시되지 않아 미확정이며, 내용 변화 없이 재제출하지 않음.
+- [x] 검색 실적 기준선 재확인: Search Console 3개월 화면의 실제 집계 기간은 2026-09-04~23(보고서 최종 업데이트 약 5.5시간 전), 속성 전체 2클릭·62노출·CTR 3.2%·평균순위 5.6. `배우 포트폴리오`는 17노출·0클릭·평균순위 6.3이며 페이지는 `/releasepilot-reports/acting/`; 핵심 앱·웹 아카이브 수요와 분리해서 해석.
+- [x] 브런치 `@rogan2534` 본인 로그인 세션에서 `앱과 웹사이트를 한눈에 보는 3D 작업 아카이브` 글을 전체 공개로 발행. 글에 아카이브·제작/기획·팝업 안내·카카오 문의 링크를 넣고 검색 주제 키워드는 작업·웹사이트·포트폴리오로 설정. 공개 글 URL: https://brunch.co.kr/@rogan2534/143. 공개 발행은 확인했으나 검색 노출·방문·문의 증가는 아직 미확인.
 - [x] 사용자 요청: Mac에서 포트폴리오 검색 노출·홍보를 `마케터`가 계속 담당하고, 빠르고 가성비 좋은 기존 도구를 우선하며 결과와 피드백을 TODO에 기록.
 - [x] `$marketer` UI 표시명 `마케터` 및 `$portfolio-marketer` 자동 연결 확인. 두 스킬 모두 `quick_validate.py` 검사 통과.
 - [x] Aside CDP 9222 복구 확인. X 발행 전 평가 도구(SuperX Tweet Tester)는 열려 있었으나, 이 요청에서 X 계정이나 발행 권한은 확인하지 않아 발행하지 않음.
-- [ ] 네이버 블로그 계정 로그인과 게시 편집 UI 확인 후 위 초안 발행 여부를 이어서 확인. 검색 노출·유입·문의 효과는 별도 측정 전까지 미확인.
+- [x] 네이버 블로그 계정 로그인과 편집 UI 확인 완료. 홈페이지 제작 체크리스트 초안을 발행한 뒤 3D 포트폴리오 사례 중심으로 고쳐 전체 공개·검색 허용을 확인. 새 제목의 네이버 검색 노출을 확인했으며 방문·문의 전환은 미확인.
 - [x] 2026-09-26 Google 공개 검색 기준선: Aside 브라우저에서 `site:delight0517.github.io` 결과에 홈페이지와 PomoFlow·ReleasePilot·Vintage Pomodoro·Jev Evidence Kit 등 자사 페이지가 표시됨. `김근후 웹사이트 제작`에서는 홈페이지가 첫 번째, 서비스 페이지가 두 번째로 표시됐고, `김근후 팝업스토어 기획`에서는 서비스 페이지가 첫 번째·홈페이지가 두 번째, `김근후 앱 개발`에서는 홈페이지가 첫 번째로 표시됨. 이는 확인 당시 한 Google 세션의 공개 검색 결과 순서이며 전체 사용자 순위·유입 성과를 뜻하지 않음.
-- [ ] Search Console 권한 후속: 현재 Aside의 Google 세션에서 `https://delight0517.github.io/` 속성에 “이 속성에 액세스할 수 없음”이 표시됨. 기존 속성·계정을 변경하지 않고 중단. 실제 노출·클릭 보고서는 권한 있는 계정에서 재확인.
-- [ ] 네이버 홍보 발행 후속: `PostWriteForm.naver?blogId=delight0517`에서 스마트에디터와 제목 영역은 열렸으나 본문 입력부가 확인되지 않았고, 브라우저 탭이 다른 Aside 작업 소유로 표시됨. 기존 홍보 초안은 그대로 두고 게시하지 않음. 소유 작업의 탭을 건드리지 않는 별도 브라우저 세션에서 작성·공개·검색 허용을 확인한 뒤 이어감.
+- [x] Search Console 권한 후속: 기존 브라우저 경로에서는 권한 오류가 있었지만 현재 사용 중인 Google 계정에서 URL-prefix 속성 접근과 소유권 검증을 확인함. 홈페이지는 Google 색인에 등록되어 있음. 검색 실적 보고서는 2026-09-04~23 자료라 새 아카이브 성과 기준선으로 쓰지 않음.
+- [x] 네이버 홍보 발행 후속: 독립된 브라우저 세션에서 `delight0517` 편집 권한을 확인해 3D 포트폴리오 사례 글을 전체 공개·검색 허용으로 게시. 2026-09-26 제목 질의의 첫 페이지에 해당 글이 노출되는 것을 확인. 포트폴리오 도메인 자체의 색인·검색 유입, 실제 방문과 문의는 미확인.
+- [x] 2026-09-26 Search Console 페이지별 실적 재확인: 3개월 보고서의 실제 집계 기간은 2026-09-04~23(최종 업데이트 약 5.5시간 전)이며 전체 2클릭·62노출. 노출/클릭은 모두 기존 `/releasepilot-reports/` 하위 페이지에만 표시되고 새 3D 아카이브 공개일(9/25) 이후 자료가 아니므로 신규 아카이브 성과로 해석하지 않음. 사이트맵은 이전 확인에서 공개 XML 정상·Search Console 읽기 실패(원인 미표시)라 재제출하지 않음.
+- [x] 2026-09-26 라이브 전환 경로 재확인: 포트폴리오 홈·서비스 페이지·Launchmate 의뢰 페이지가 모두 HTTP 200. Launchmate 공개 본문에서 `35,000원`, `3일`, `상담 없이`, `신청서` 문구 확인; sitemap은 `application/xml`, 13개 URL로 응답. 같은 시점 Search Console sitemap 상세는 마지막 읽음 2026-09-26, 발견 0, `사이트맵을 읽을 수 없음`만 표시하고 구체 원인은 제공하지 않음. Google 공식 도움말은 최상위 `Couldn't fetch`를 파일을 가져오지 못한 상태로 구분하며 세부 오류 확인·URL 실시간 검사 권고; 실시간 검사는 과거 통과했으나 현재 구체 차단 근거는 없어 내용 변경 없이 재제출하지 않음.
+- [x] Build 44 (2026-09-26): PageSpeed가 화면에 42~52px로 표시되는 프로필 이미지를 400×400·237,528바이트로 내려받던 것을 128×128·26,913바이트 출력으로 바꿔 약 89% 절감. Pages run `36208974362`, IndexNow run `36208974891` 성공. 공개 HTML 확인 후 동일 PageSpeed 조건에서 모바일 78→86·LCP 4.7→3.5초, 데스크톱 94→99·LCP 1.5→0.8초.
+- [x] Build 45 (2026-09-26): Google Fonts stylesheet를 preload 후 비동기 적용해 모바일 렌더 차단 요청을 제거하고 기존 폰트 패밀리·`display=swap` 유지. Pages run `36209175807`, IndexNow run `36209176633` 성공. 라이브 HTML 반영 확인. PageSpeed 후속 모바일 87·LCP 3.3초, 데스크톱 99·LCP 0.8초; 실험실 점수는 변동하므로 단일 증분 효과로 해석하지 않음.
+- [x] Build 46 (2026-09-26): 사용자 피드백 반영 — “만드는 사람” 표현을 프로젝트 아카이브 소개로 교체하고, 생성형 SVG 목업을 제거. 공개 링크가 없는 작업 6개와 홈페이지 자기 링크·중복 가이드 하위 페이지 7개를 전시에서 제외. 공개 웹 프로젝트의 실제 화면 캡처 19장을 `previews/`에 저장해 23개 공개 작업에 연결(나머지 앱은 App Store 실제 스크린샷 사용). 캡처 누락/로드 실패 시 해당 카드만 숨김. 로컬 데스크톱 미리보기 및 라이브 홈페이지 새 문구·이미지 19장 모두 HTTP 200 확인. 커밋 `aa42fb2`, GitHub Pages 배포 반영, 자동 IndexNow workflow run `36210491049` 성공. Google 색인/유입 증가는 별도 미확인.
+- [x] Build 47 (2026-09-26): 3D 궤도 회전 때 카드가 구체 표면의 위도·경사까지 따라 돌아가던 동작 수정. 프로젝트 화면은 구체 위 위치·깊이는 유지하고, 회전량만큼 역회전해 카메라를 향하고 수평을 유지하게 함. 페이지 스크립트 문법 및 diff 확인 완료. 커밋 `3dd0772`; GitHub Pages 배포 후 라이브 HTML의 역회전 로직 확인, Pages run `36210665912`·IndexNow run `36210666417` 성공.
+- [x] Build 48 (2026-09-26): 모바일 헤드라인의 원근 확대 때문에 좌우 여백이 거의 없어지는 현상을 조정. 390×844와 320×700 브라우저 뷰포트에서 제목이 화면 안에 들어오고 문구가 읽히는 것, 문서 가로 넘침 없음 확인. 작업 그리드는 390px에서 2열, 320px에서 1열로 표시. 3D 수평·세로 드래그 시 구체는 회전·기울고 카드 평면의 합성 회전은 상쇄됨을 브라우저 변환 행렬로 확인. 커밋 `48624cf`; 라이브 HTML 반영 및 Pages run `36211433879`, IndexNow run `36211434065` 성공.
+- [취소] Notion 원본 자동 연동 (2026-09-26): 사용자 요청으로 현재 목표에서 제외. 향후 사용자가 다른 방식으로 제공하는 자료를 기준으로 업데이트.
+- [x] 2026-09-26 Notion 원본 재확인: 제공된 앱 페이지는 현재 로그인된 브라우저에서 열림. 프로젝트 모음의 공개 서비스 링크들은 기존 아카이브에 포함되어 있음. `3d 작업물들 포폴`에는 게임 아티스트 포트폴리오 링크만 있고 이미 전시 중이며, `앱개발 포트폴리오 리포트 허브 23`은 기존 포트폴리오·블로그/링크트리·마플샵·AI 포트폴리오 참고 페이지를 연결함. 참고 페이지에는 새 앱·웹의 검증 가능한 설명이나 성과가 없어 새 카드를 만들지 않음. MCP/브라우저 간 자동 동기화는 여전히 확인되지 않으므로 다음 신규 자료 입력 시 수동 업데이트 경로 또는 일반 데이터베이스/export 구조를 먼저 확정.
+- [x] 2026-09-26 Google Search Console 후속 확인: 홈페이지 `/`는 기존 Google 색인에 등록됨. URL Inspection 실시간 테스트 결과 `URL을 Google에 등록할 수 있음`, 공개 상태 `페이지 색인을 생성할 수 있음`, 개선사항 없음. Build 48 변경 뒤 색인 생성 요청을 다시 제출했고 성공 모달에서 크롤링 대기열 추가 확인(순위·색인 갱신 시점은 미확인). `/sitemap.xml`은 공개 HTTP 200·`application/xml`로 13개 URL을 제공하지만 Search Console 상세는 계속 `사이트맵을 읽을 수 없음`·발견 0이고 구체 원인을 표시하지 않음. 기존 사이트맵은 재제출 반복하지 않음.
+- [x] Build 49 (2026-09-26): 사용자 피드백 — 회전하는 프로젝트 카드가 늘 관람자와 수평을 유지해 평면적이라는 점을 수정. 카드의 `rotateX/rotateY` 역보정을 제거해 카드가 구체의 Y 회전과 X 기울기를 따라가도록 변경; 구체 위 좌표·깊이·밝기 효과는 유지. 인라인 JavaScript 문법 검사 통과, diff에서 카드 역회전 제거 확인. Pages run `36211901270`·IndexNow run `36211901815` 성공, 라이브 `?build=49` HTML에서 변경 확인. 배포된 HTTPS 데스크톱에서 가로 드래그로 궤도 회전·세로 드래그로 기울어짐 확인. 같은 공개 페이지를 390×844 브라우저 뷰포트에서도 열어 가로 드래그 회전과 카드 기울어짐 확인(실제 터치스크린 검증은 아님); 테스트 후 기본 뷰포트 복원.
+- [x] 사용자 피드백: `file://` 로컬 페이지는 브라우저 정책이 차단하며 우회하지 않음. 다음 웹 UI 확인은 정책이 허용한 공개 HTTPS 배포 페이지를 브라우저에서 직접 조작하는 방식으로 진행. 배포 전 로컬 미리보기는 공식 경로가 제공될 때만 사용.
+- [x] 2026-09-26 실제 모바일 브라우저 플로우 재확인(Build 49): 라이브 `?build=49`를 390×844 뷰포트에서 열고 3D 아카이브 카드 선택→Launchmate 상세 모달→작업 전체 목록→앱/웹사이트 필터 전환을 확인. 사이트 소개의 신청 금액·3일 프로토타입 문구와 카드 내 서비스 링크 URL을 확인했고, 링크 클릭 뒤 브라우저 탭 목록에 새 페이지가 나타나지 않아 외부 페이지 도착까지는 검증되지 않음(링크 장애로 단정하지 않음). 테스트 후 뷰포트 기본값 복구. 터치스크린 실기기 QA가 아닌 브라우저 모바일 뷰포트 테스트.
+- [x] 2026-09-26 라이브 CTA 실제 Chrome 재검증(Build 49): 일반 Chrome에서 3D 아카이브의 Launchmate 카드를 열고 `서비스 페이지 열기`를 클릭. Chrome 새 탭이 `https://launchmate-app-builders.rogan2534.chatgpt.site/`로 열렸고, 서비스 페이지 제목·35,000원 시작가·3일 프로토타입 안내·앱 의뢰 폼이 실제 렌더링됨을 확인. 폼 CTA 클릭 시 `#contact`로 이동. 아무 정보도 입력하지 않고 제출 버튼을 눌렀을 때 앱 설명·이름·연락처·개인정보 동의 필수 검증에 걸려 전송되지 않음. 실제 의뢰 전송은 하지 않음. 인앱 브라우저에서는 `target=_blank` 새 탭이 목록에 잡히지 않았으나 일반 Chrome에서는 정상 작동함.
+- [x] 2026-09-26 아카이브 프로젝트 링크 1차 접근성 점검(Build 49): 현재 `index.html`의 프로젝트 카드 URL 23개와 ApplyPilot 시제품 URL 1개를 공개 HTTPS에서 Range GET으로 병렬 확인. 전부 200 또는 정상 206 Partial Content로 응답하고 오류/리다이렉트 장애 없음. 이는 URL 도달성 확인이며 각 프로젝트 화면의 기능·콘텐츠 QA를 모두 뜻하지 않음. Launchmate는 일반 Chrome에서 실제 페이지 렌더링도 별도 확인.
+- [x] 2026-09-26 Google 검색 노출 현황 실시간 재확인(Build 49): Search Console 페이지 색인 보고서는 마지막 업데이트 2026-09-21로 2개 미색인(홈페이지·`/releasepilot-reports/yena/`, 최종 크롤링 9/5·8/13)을 표시했으나 개별 URL 검사에서는 홈페이지와 핵심 의뢰 전환 페이지 `/web-app-planning.html` 모두 `URL이 Google에 등록되어 있음` 확인. 보고서 데이터 지연과 현재 URL 상태를 분리함. Search Console의 제출 사이트맵 3개(`/sitemap.xml`, `/jev-evidence-kit/sitemap.xml`, `/releasepilot-reports/sitemap.xml`)는 전부 `가져올 수 없음`·발견 0 표시; 세 주소 모두 현재 Googlebot User-Agent GET에 HTTP 200·application/xml 응답. 메인 사이트맵은 XML 파싱 성공·14 URL, sitemap 내 14 URL 모두 HTTP 200 및 자기 URL canonical, `robots.txt` 공개 200·Allow /와 sitemap 선언 확인. GSC의 가져오기 오류 원인은 UI에 세부 설명이 없어 미확정, 반복 제출하지 않음.
+- [x] 2026-09-26 Search Console sitemap live test (read-only): URL 검사에서 `https://delight0517.github.io/sitemap.xml` 실시간 테스트 완료; Google 검사 도구 스마트폰, 크롤링 허용 `예`, 페이지 가져오기 `성공`, 색인 생성 허용 `예`. URL 검사 보고서는 파일 URL 자체를 `등록되어 있지 않음`으로 표시(사이트맵 파일이 HTML 페이지가 아니므로 일반 페이지 색인 상태와 분리). 공식 Search Console 문서의 `Unknown`은 알려진 sitemap 형식이 아니거나 아직 처리되지 않은 경우를 포함. 현재 HTTP/XML/robots 문제 증거 없음; 기존 제출을 반복하지 않고 처리 상태 관찰.
+- [x] 2026-09-26 Notion 원본 재조사: 연결 워크스페이스 `김근후` 확인. MCP 검색 결과는 0건이며 원본 app-page ID 및 내부 하위 페이지 fetch는 `object_not_found`; 연결 권한/유형상 MCP API 수집 불가. Notion 게시 UI가 공개 도메인 `vivid-wave.notion.site/app-3816d6203eea80ecb791cde761538373`를 표시하고, 익명 브라우저에서 앱 링크 목록 렌더링은 확인. 다만 일부 비공개 항목은 `No access`, 페이지 게시 설정의 `검색 엔진 인덱싱`은 꺼짐. 공개 브라우저 렌더링은 가능하지만 서버 HTML에는 콘텐츠가 없어 GitHub Pages의 저비용·신뢰 가능한 무인 동기화 경로는 아직 입증되지 않음. 검색 색인을 켜거나 private 페이지를 공개하지 않음. 현재 공개 프로젝트 URL은 아카이브와 일치; 새 자료 유입 시에는 공개 링크만 수동 반영하고 검증 가능한 제목·설명·이미지만 사용.
+- [x] 2026-09-26 Search Console/전환 후속 확인(Build 49): 팝업스토어 기획 페이지 URL 검사에서 기존 Google 색인 상태는 `크롤링됨 - 현재 색인이 생성되지 않음`, 마지막 크롤링 2026-09-26 03:43, 가져오기 성공·색인 허용. 12:08 KST Google 실시간 테스트(스마트폰)는 URL을 등록할 수 있음·개선사항 없음. 최신 테스트 뒤 색인 생성을 한 번 요청했고, Google 확인 창에서 우선순위 크롤링 대기열 추가를 확인(실제 검색 노출은 미확인). 페이지에서 합성 예시 값으로 문의 초안 생성, 입력 내용이 브라우저 로컬에서 형식화되고 이메일 작성·카카오톡 링크가 나오는 것을 확인; 실제 이메일/카카오톡 전송 없음.
+
+- [x] 사용자 목표 조정 (2026-09-26): Notion 연동은 포기하고 실제 존재하는 작업만 전시하며 3D 회전 중 카드 면을 관람자와 평행하게 유지하는 데 집중.
+- [x] Build 50 (2026-09-26): Build 49에서 빠진 카드 역회전을 복구해 구체는 회전·기울고 카드 화면은 관람자를 향하게 수정. Commit `8fb3998`, `main`에 push 및 공개 `?build=50` 반영. 실제 HTTPS 페이지에서 데스크톱 1440×900 가로·세로 마우스 드래그와 모바일 390×844 터치 가로 스와이프를 재현; 23개 카드 로드, 문서 폭 390px, 각 회전 뒤 카드 면 법선 오차 0.000001 미만. 현재 카드 프로젝트 링크 23개는 전부 HTTP 200 또는 정상 Range 206, 반환 페이지 제목이 프로젝트와 일치. 인라인 JavaScript 문법·로컬 캡처 19장도 확인. 실기기 QA는 아님.
+
+- [x] Build 51 (2026-09-28): 요청에 따라 포트폴리오 최하단에 본사 위치 `홍익길 14-1`을 추가하고 한국어·영어·일본어·중국어·스페인어 라벨을 현재 표시 언어에 맞춰 적용. Commit `970bc62`, GitHub Pages run `36375935912` 성공. 공개 HTTPS 응답 HTTP 200, 주소·CTA 링크 확인. 사용자가 제공한 주소 문자열을 그대로 사용했으며 지도/상세 주소는 임의 생성하지 않음.
+
+
+- [x] Build 52 (2026-09-28): 포트폴리오 3D 드래그 축 부호를 포인터 이동과 일치시키고 관성 부호도 같은 방향으로 맞춤. Commit `da0e135`, GitHub Pages run `36376272086` 성공. 공개 HTTPS Build 52 응답에서 좌우·상하 회전 계산과 관성 로직을 확인.
+
+- [x] Build 53 (2026-09-28): 실제 다국어 원본 화면이 있는 Launchmate, Vintage Pomodoro, PomoFlow, GIL Local Errands 썸네일을 한국어·영어·일본어·중국어·스페인어별로 캡처해 연결. GIL MenuRing은 실제 손님용 예시 메뉴 SVG를 한국어·영어·일본어·중국어로 연결(스페인어 메뉴 미제공이라 기존 원본 화면 유지). 단일 언어 프로젝트와 App Store가 같은 이미지를 제공하는 앱 스크린샷은 원본 유지. 공개에서 5개 언어 각각 23개 카드, 이미지 로드 0개 실패, JavaScript 오류 0 확인. Commits `9fbaf83`, `e8496ba`; Pages run `36378741887` 성공.
+- [x] Build 54 (2026-09-28): 카드의 일반 `웹사이트·웹 앱` 배지를 실제 기능 중심 상품명으로 교체하고 한국어·영어·일본어·중국어·스페인어를 제공. 브랜드명과 시제품·예시 데이터·체험판 표시는 유지. 공개 390×844 화면에서 5개 언어 각각 23개 카드, 라벨, JavaScript 오류 0, 가로 넘침 없음 확인. Commit `4ac7264`; GitHub Pages run `36379476675` 및 SEO/IndexNow run `36379477336` 성공. Google 색인·검색 유입 효과는 미확인.
+- [x] Build 55 (2026-09-28): 상단 메뉴 옆에 지구 아이콘 언어 선택기를 추가. 한국어·영어·일본어·중국어·스페인어 옵션을 제공하며 선택 시 현재 주소의 다른 쿼리는 유지하고 `lang`만 변경해 해당 언어로 다시 표시. 320px·390px·1440px 로컬 화면에서 버튼 겹침 없음과 언어 변경을 확인하고, 공개 HTTPS에서 390px·1440px 모두 한국어→영어 전환·제목·URL 반영 확인. Commit `fd61a07`; Pages run `36379761283`, SEO/IndexNow run `36379762024` 성공.
+- [x] Build 56 (2026-09-28): 수업 알리미 항목에 확인된 고유 제품 사이트 `/everytime-reminder/`를 대표 미리보기·제품 사이트 버튼으로 연결하고, App Store 설치 버튼은 별도로 유지. 해당 페이지는 현재 HTTP 200이며 수업 알림 제품 소개와 설치 CTA를 확인. 공개 모바일 화면 5개 언어에서 23개 카드, 실제 제품 페이지 iframe·제품 사이트 링크·App Store 링크 및 버튼 번역을 확인. Commit `40affb6`; Pages run `36380270017`, SEO/IndexNow run `36380270442` 성공.
+- [x] Build 56 마우스 상호작용 QA (2026-09-28, 공개 Chrome 1440×900): 첫 등장 시 제목 3줄이 순차 페이드인 완료. 포인터 hover만으로는 제목이 숨지 않고 드래그 시작 시 약 0.4초 페이드아웃, 드래그 중 3D 구체 회전과 제목 숨김 유지, 마우스 놓은 뒤 4.8초에도 숨김, 5초부터 페이드인 시작해 약 0.65초 내 완전 표시 확인. 오른쪽·아래 방향 드래그에서 Y·Z·X 회전값이 변했고 텍스트 선택·콘솔 오류 없음.
+- [x] Build 57 (2026-09-28): 모바일 `touch-action: pan-y`가 세로 드래그 입력을 브라우저 스크롤에 넘기던 설정을 `none`으로 수정하고, 터치 세로 우세 방향에서 회전을 취소하던 조건을 제거. 제목을 회전 3D 월드 밖 화면 중앙 고정 오버레이로 분리해 드래그 중 페이드아웃·5초 유휴 후 복귀하도록 하고, `prefers-reduced-motion` 환경의 전역 0.14초 제한에서도 제목 페이드를 0.65초로 유지. 로컬 390×844에서 세로 드래그 시 X 회전 -4°→-32°, 제목 고정 위치·숨김, 터치 입력 CSS `none`, 오류 0 확인. 공개 Build 57도 390×844 세로 드래그·숨김, 전환 시간 0.65초, 오류 0 확인. JS 문법 및 `git diff --check` 통과. Commit `009c442`; GitHub Pages run `36385112939` 성공. 실기기 터치 QA 아님.
+- [x] Build 58 (2026-09-28): 상세보기에서 프로젝트 제목을 브랜드명 대신 목적 중심 상품명으로 표시(예: `동네 심부름 찾기`), 브랜드명과 태그는 보조 정보로 이동하고 `Website · App production` 같은 형식 분류는 제거. 3D 카드·전체 목록의 접근성 이름에도 용도와 프로젝트명을 함께 제공. 로컬 화면에서 GIL 동네일 상세 제목·설명·브랜드 링크가 구분되어 보이는 것과 23개 카드 모두 목적형 이름이 있는 것을 확인. 인라인 JS 문법·`git diff --check` 통과. Commit `4731dce`; GitHub Pages run `36385862108` 성공. 공개 한국어 페이지에서 GIL 동네일 제목 `동네 심부름 찾기`, 브랜드 보조표기, 기능 설명을 확인하고 일본어 카드도 용도 중심으로 번역되는 것을 확인.
+
+- [x] Build 59–60 (2026-09-29): 앱 제작 검색 유입용 `/app-development.html` 랜딩 페이지 공개. 27,000원부터·서버 연동 포함·무료 수정 최대 3회, 고민 안내·실제 작업 링크·FAQ·구름형 서비스 안내·한국/일본 문의 선택을 추가. 타이틀·설명·canonical·Service JSON-LD·사이트맵 및 아카이브 진입 링크 반영. Chrome 화면에서 첫 화면 CTA와 한/일 문의 전환을 확인. Commits `a0a0d3b`, `77124ed`; Pages run `36508407575`, `36508811198` 및 SEO/IndexNow run 성공. Google Search Console 실시간 검사에서 `URL을 Google에 등록할 수 있음`, 색인 생성 요청은 우선 크롤링 대기열 접수. 실제 색인·검색 노출은 미확인. 전화·문자 번호와 일본 LINE 링크를 받으면 연결 예정.
+
+- [x] Build 61 (2026-09-29): MotionSites의 Price Calculator SaaS와 NexaCore 공개 방향을 참고해 랜딩페이지에 반투명 고정 헤더, 라임 포인트 가격 카드, 첫 화면 CTA가 보이는 타이포/간격을 적용. 회원 전용 전체 프롬프트나 에셋은 사용하지 않고 기존 정적 UI와 콘텐츠를 유지. 공개 Chrome 1280×720에서 가격과 CTA 동시 노출을 확인. Commit `ba996a8`, Pages run `36509302416`; 기존 GSC 색인 요청은 이미 대기열 접수 상태이므로 중복 제출하지 않음.
+
+## 첫 앱 외주 고객 획득 목표 (2026-09-29)
+
+- [x] 사용자가 명시한 첫 고객 확보를 활성 goal로 등록. 사이트 유입, 지역·채널별 문의, 숨고 리드, 실제 계약·결제를 분리해 근거가 확인될 때만 기록.
+- [x] Google에서 정확한 `앱 만들어주기 싼 곳` 검색 시 `/app-development.html`이 현재 검색결과 1페이지에 표시되는 것을 확인(한국어 로그인 세션 기준, 위치 개인화 가능). Search Console URL 검사는 `URL is on Google` / 색인됨. 실제 전체 순위·지속 노출은 보장하지 않음.
+- [x] Search Console 성과 기준선 조회: 사이트 전체 선택 기간 3 clicks / 69 impressions / CTR 4.3% / avg position 5.1. 랜딩 URL 필터는 0 clicks / 0 impressions; 기간 내 유입 국가 데이터는 랜딩에 없음. 보고서 최신 데이터는 6.5시간 전, 차트 표시 범위 2026-09-04–09-26.
+- [ ] 숨고 계정/프로필 특정 불가. 사용자의 로그인 계정 또는 프로필 URL을 확인한 뒤 서비스 설명·가격·응답·문의 통계를 관리. 숨고캐시 구매, 유료 노출은 별도 확인 없이 진행하지 않음.
+- [x] 랜딩에는 동의 기반 익명 분석이 배포됨. 30일 summary 현재 totalEvents 0 / uniqueVisitors 0; 동의하지 않은 방문은 계측되지 않으며, 지역/출처별 실제 방문은 아직 확인할 수 없음.
+- [ ] 사용자가 공개용 전화/SMS 번호, 일본 LINE URL, 숨고 프로필 식별 정보를 제공하면 문의 경로와 외부 채널 관리를 이어감.
+
+- [x] Build 62 (2026-09-29): 앱 제작 랜딩 첫 화면에 포트폴리오 바로가기 버튼 추가. 올리브/검정 팔레트를 미드나잇 블루·라임·코랄로 재정리하고, 가격·서버연동 포인트와 문의 CTA 대비를 강화. 히어로 순차 등장, 섹션 스크롤 리빌, 작업 카드/단계/버튼 마이크로 인터랙션 추가; `prefers-reduced-motion`에서는 정적 표시. 로컬 1280×720 미리보기와 공개 HTTPS 응답에서 새 팔레트·히어로 포트폴리오 링크·스크롤 리빌·모션 감소 설정을 확인. Commit `4a90267`; Pages run `36510171292` 성공. 모바일 공개 화면은 별도 확인하지 않음.
+- [x] Build 63 (2026-09-29): 랜딩 통계는 사전 동의 뒤에만 전송되도록 함. 방문·섹션·문의창/지역 선택·문의 채널/포트폴리오 이동, 유입 호스트·UTM, 기기, Cloudflare 추정 국가와 광역 지역 코드를 익명 집계. IP 자체를 분석 KV에 저장하지 않으며 방문 집계는 180일 후 만료. 개인정보·통계 안내 및 설정 변경 경로 추가; 포트폴리오 내부 링크에 UTM 태그 부착. Worker `releasepilot-reports` Commit `ba6b365`, Cloudflare Version `32e1c7c7-5b18-450e-849d-c8e28803b86d`; 로컬 self-check에서 KR/11·naver/organic/fall_launch 집계를 확인하고 dry-run 성공. 공개 summary endpoint에서 필드와 현재 0명/0 events 기준선 확인. 랜딩 Commit `f80656f`, Pages run `36511922792` 성공, 정책 문서 HTTP 200. 사용자 방문/문의는 아직 미확인.
+- [ ] 채널 운영 상태(2026-09-29): Naver Blog `delight0517`과 Brunch `@rogan2534`는 기존 확인에서 로그아웃. Soomgo `/profile`은 로그인으로 리디렉션되고 공개 검색에서도 본인 프로필을 특정하지 못함. Soomgo 운영은 로그인/프로필 확인 후 이어갈 것. 가입 약관 동의나 유료 노출은 하지 않음.
+- [ ] 30일 익명 통계 조회: `https://cloud-account-storage.imdisablebutgodisable.workers.dev/analytics/summary?appId=app-development&days=30` — 기준선 0 visitors / 0 events. 동의 기반 실제 방문이 쌓인 뒤 출처·지역별로 검토.
+
+- [x] Build 64 (2026-09-29): 앱 개발 랜딩의 시각 방향을 웜 페이퍼·잉크·코발트·코랄 팔레트로 다시 잡고, 히어로 목업과 가격/수정 안내의 순차 모션 및 구름형 항목별 리빌을 추가. 첫 화면과 실제 작업 섹션의 포트폴리오 링크에 출처 UTM을 연결하고 reduced-motion 정적 표시 유지. 인라인 JS 문법·`git diff --check` 통과. Commit `2602a47`; Pages run `36512970217` 성공, 공개 HTTPS HTTP 200 및 색인·Google 결과 표시 확인.
+
+- [x] Build 65–72 (2026-09-29): 가격 혼선을 줄이도록 27,000원을 시작가로 명확히 하고, 범위·총액·외부 초기/월 이용료·결제/세금/취소 조건을 의뢰 확정 전에 서면 안내한다고 표시. 작동하지 않는 전화/SMS/LINE 옵션을 빼고 한국 카카오톡·이메일, 일본 이메일만 연결. `?lang=ja` 일본어 페이지와 통계 안내 번역, 문의·언어 접근성 라벨, 포트폴리오 이동 시 일본어 유지, 한국어/일본어 hreflang 및 Japanese canonical 설정, 390px 모바일 제목·레이아웃 개선. 커밋 `c419a03`, `2925c75`, `3d907ae`, `c1428d8`, `be7fb10`, `ee28c2d`, `a392d97`, `78cc874`; 라이브 문의 경로와 일본어 개인정보 설정 변경을 브라우저에서 확인. Search Console에서 한국어 URL은 이미 색인됨으로 확인되어 재크롤링 요청 접수. 일본어 `?lang=ja`는 기존 URL 미발견이었으나 실시간 검사에서 Google 접근 가능으로 확인 후 우선 크롤링 대기열 요청 접수(실제 색인·순위 변화는 미확인). 실제 전화번호와 일본 LINE 링크 및 확정 결제 정책은 아직 받지 않아 활성 채널로 표시하지 않음.
+- [x] Build 73 (2026-09-30): 앱 제작 랜딩의 핵심 설명문 글자색이 어두운 배경과 겹쳐 읽기 어려운 문제를 기존 `--muted` 색으로 수정. 문의 전 주요 제안의 가독성을 높임.
+- [x] Build 74 (2026-09-30): 공개 중인 셀라 성경 묵상 웹 앱을 포트폴리오에 추가. 한국어 기본 카드와 영·일·중·서 번역, 라이브 앱 미리보기 이미지를 반영. 모바일/데스크톱 로컬 렌더링 확인, GitHub Pages 배포 및 라이브 링크·미리보기 HTTP 200 확인. Commit `a18de96`; Pages run `36673434182`, SEO Auto-Ping run `36673434882` 성공.
+
+## 앱 제작 서비스 노출 실험 (2026-10-01)
+
+- [x] Naver Blog에 이미 공개한 `앱 외주 의뢰 전, 견적을 가르는 5가지 질문`과 겹치지 않도록 웹앱/네이티브 선택 주제로 새 검색형 글과 대표 이미지를 준비. 파일: `marketing/app-web-or-native-naver-post.md`, `marketing/web-app-or-native-article.png`. 서비스 안내 링크에는 출처별 UTM을 붙임.
+- [ ] 게시 대기: 공개 프로필은 확인됐지만 Naver 계정은 로그아웃 상태. 로그인된 게시 세션이 확인되면 초안과 이미지를 게시하고 공개 글 URL 및 24시간/7일 노출·클릭을 기록.
+- [x] 2026-10-01 30일 동의 기반 랜딩 분석: 0 visitors / 0 events. 동의를 거부한 방문은 집계되지 않으므로 전체 유입 0을 뜻하지 않음. 게시·방문·문의·매출은 서로 다른 증거로 집계.
+
+## 앱 제작 페이지 방문 통계 (2026-10-01)
+
+- [x] Build 75: 앱 제작 페이지 하단에 방문 통계 창 추가. 오늘/최근 30일 페이지 조회와 동의한 익명 브라우저 수, 국가·광역 지역별 페이지 조회를 한국어·일본어로 표시. 사이트 방문자에게 공개되는 익명 합계임을 안내하고 개인정보 페이지에 반영. GitHub Pages commit `be44815`, run `36809695392` 성공.
+- [x] 공용 Cloudflare Worker가 `page:view`만 국가·광역 지역별로 따로 합산하도록 수정해 기존 클릭·섹션 통계와 분리. Worker commit `f326ba3`, deployed version `7a55a401-beb0-4d9e-b57c-7b1ad1fb7a3e`; 샘플 집계 확인.
+- [ ] 실제 집계는 통계에 동의한 방문부터 시작. 배포 직후 라이브 기준은 0 조회/0 브라우저였으며, 지역 데이터는 2026-10-01 이후 동의 방문부터 표시. 동의 거부 방문은 집계되지 않음.
+- [x] Build 76 (2026-10-01): 포트폴리오의 Selah 카드와 JavaScript 미지원용 정적 링크를 현재 GitHub Pages 주소로 갱신. Commit `1fd90d2`; GitHub Pages build `1251689987` 상태 `built`. 공개 홈페이지 HTTP 200에서 새 주소 2곳, 구 Sites 주소 0곳을 확인하고 Selah 페이지 HTTP 200 확인. 검색 색인·방문·활성 사용자 증가는 미확인.
+- [x] 2026-10-01 Metricool 연결 확인: 브랜드 `7124437`의 Instagram 프로필 `vivid_wave` 연결을 확인. Free 요금제와 MCP는 브랜드 1개·월 20개 게시·30일 분석을 지원하므로 $20 업그레이드 불필요; 결제하지 않음.
+- [x] Build 77 (2026-10-01): 최신 Selah UI를 잘못 대표하던 미리보기를 피하고 새 정사각형 홍보 이미지 `marketing-assets/selah-instagram-2026-10.png`를 추가. Commit `e71002e`; GitHub Pages build `built`, 공개 이미지 HTTP 200·PNG 1,892,152 bytes 확인.
+- [x] 2026-10-01 Instagram 첫 게시 예약: 이미지와 한국어 문구를 Metricool post `385531416`으로 2026-10-02 10:00 KST에 예약. 재조회에서 `PENDING`, `autoPublish=true`, 이미지 연결 확인. 아직 게시·도달·클릭·가입은 미발생/미확인; 예약 실행 후 결과를 조회할 것.
+
+
+## RiseSync 소개 페이지 전환 개선 (2026-10-01)
+
+- [x] Build 78: `/risesync-premium.html`을 낮잠 자동 감지 알람과 목표 수면 시간 기반 밤 기상 알람 중심의 한국어 제품 랜딩으로 개편. 허위 구독자 긴급 문구·미검증 월 구독 가격·잘못된 App Store 링크 제거, OG 검색/공유 미리보기와 인라인 SVG 콘셉트 비주얼, 개인정보 동의형 기존 방문 분석 스크립트 유지.
+- [x] 배포 전 확인: `data/apps.json`은 RiseSync를 `BLOCKED`/비공개로 표시하고, App Store ID 조회는 결과 0건; App Store와 Google Play 다운로드 URL은 현재 HTTP 404. 페이지에는 다운로드 불가 상태를 명시하고 출시 소식 이메일 문의를 대안 CTA로 둠.
+- [x] GitHub Pages 배포: commits `d7d5884`(랜딩)·`c202f7c`(sitemap), Pages workflow `success`. 공개 랜딩 HTTP 200·새 제목/H1·canonical·설명·스토어 미공개 문구 확인, 구독자 수/가격/가짜 App Store 링크 잔존 0; sitemap 17 URL·HTTP 200, robots.txt HTTP 200. Search Console sitemap 제출 2026-10-01 접수(`pending`, 오류/경고 0); URL Inspection은 `URL is unknown to Google`, 실제 색인 요청/색인은 확인되지 않음. 다운로드 링크는 App Store/Google Play 모두 비공개여서 없음.
+
+## RiseSync 미국 영문 페이지 및 방문 통계 (2026-10-01)
+
+- [x] Build 79: 영문 `/risesync-en.html` 랜딩, ko/en-US hreflang, 한영 전환, 2026년 11월 출시 목표(스토어 심사에 따라 변동) 표기. RiseSync 전용 `risesync` 익명 분석은 방문자 동의 후 페이지/유입을 기록하고, 공개 30일 합계를 페이지 내 통계 창에서 확인. 개인 이름·연락처·IP를 분석 KV에 저장하지 않는 기존 Cloudflare Worker 계약과 공개 summary 응답을 확인.
+- [ ] 배포 후 Pages workflow 및 영어 페이지 공개 응답/통계 기록 동의 흐름을 확인. 실제 미국 방문과 출시 일정은 아직 미확인.
+
+- [x] 배포 확인: 커밋 `d60bc62`·`6e47abd`·`db9e442`·`2b94812`, Pages run `36841796989` success, SEO Auto-Ping `36841797588` success. 한국어/영어 URL HTTP 200, 목표 출시 문구·통계 UI·hreflang 확인; sitemap 영어 URL 1회 수록. `risesync` 공개 30일 합계 API는 `0 visitors / 0 events` 기준선 응답. 동의 후 실제 기록 전송은 방문자 동의가 필요해 미검증.
+
+## RiseSync 미국 사전 출시 홍보 (2026-10-01)
+
+- [x] 영문 랜딩 메타 제목·설명을 미국 검색 의도(nap alarm, sleep-aware alarm)에 맞추고 출시 전 FAQ를 추가. 미출시/스토어 심사 변동 문구 유지.
+- [x] Google Search Console에서 영문 URL이 `URL is unknown to Google`임을 확인하고 기존 사이트맵 재제출 및 영문 URL 추적 등록. 사이트맵 접수는 pending, 오류/경고 0; 추적 즉시 점검에서도 미색인 상태.
+- [x] X 및 Instagram용 미국 영어 사전 출시 게시물 초안을 `marketing/risesync-us-prelaunch-posts.md`에 작성. X 초안 로컬 편집 점수 89/100(도달 예측 아님), 첫 댓글 링크 UTM 포함.
+- [ ] 외부 게시 전 정확한 본인 채널과 게시 계정 확인 필요. 현재 Metricool 연결 브랜드는 Instagram `vivid_wave`로 RiseSync 계정인지 확인되지 않아 게시하지 않음. 미국 실제 유입/관심 반응은 아직 미측정.
+- [x] 후속 배포: 영문 SEO/FAQ 수정 commit `a1281b1`, Pages run `36842610877` success, SEO Auto-Ping `36842611772` success. 라이브 영문 페이지 HTTP 200, 새 title과 출시 FAQ 확인. Google 추적 재검사 결과 아직 미색인(최근 crawl 없음).
+
+
+## 앱개발 첫 의뢰 확보 계획 재정리 (2026-10-03)
+
+- [x] 사용자 보고: 앱개발 의뢰가 아직 없음. 고객 오퍼와 고객 획득 전략 담당 에이전트 2명과 검토해 `marketing/app-development-first-client-plan-2026-10-03.md`에 10월 3~16일 계획, 소개 문구, 문의 템플릿, 채널별 실행과 수정 기준 작성.
+- [x] 공개 앱개발 HTML과 30일 summary 재조회: 가격 중심 첫 화면, 지역 선택 문의 경로 확인; 동의형 pageViews/uniqueVisitors/totalEvents 모두 0. 전체 방문 0으로 해석하지 않음.
+- [ ] 소규모 운영자의 신청·진행 관리 문제를 첫 가설 고객으로 검증. 실제 사례 1~2개와 27,000원 시작가 해당 작업 범위 확인 후 제안·문의 동선 개선. 페이지 변경·배포는 아직 미실행.
+- [ ] 기존 네이버 앱/웹 선택 글 게시 대기와 숨고 프로필 미특정 항목을 이어서 처리. 현재 로그인/프로필 확인 필요; 새 유료 도구나 중복 계정 생성 없이 기존 채널 우선.
+- [ ] 허가된 연락 경로의 적합 후보 10명+10명 실험 준비. 외부 개인 발송은 대상·최종 문안 승인 후 진행; 실제 답변·상담·견적·계약·결제를 분리해 기록. 게시/발송/자동 일정은 이번 작업에서 실행하지 않음.
+
+
+## 실제 공개 의뢰와 검색 클릭 지역 확인 (2026-10-03)
+
+- [x] 사용자 요청에 따라 공개 의뢰 표본과 실측 유입 조사. `marketing/app-development-demand-baseline-2026-10-03.md` 및 JSON에 출처·범위·현재 상태와 API 집계 기록.
+- [x] GSC 완결 기간 9월 3~29일 전체 속성 88 노출/3 클릭, 앱 제작 안내 1 노출/0 클릭 확인. 전체 클릭 한국 3건, 앱 제작 국가·검색어 행 없음. 최근 30일 동의형 방문 이벤트 0; 전체 방문이나 실제 앱 이용량으로 해석하지 않음.
+- [x] 업무 시스템 관련 공개 목록 첫 페이지 ID 10개 중 모집 중 5개·마감 5개 확인. 마감/채용/캐시 상태를 실제 외주 요청량과 구분. 개인·비공개 LLM 이용자 데이터 접근 없이 조사.
+- [x] 14일 계획에 업무 입력·현황·운영 도구 정리 수요와 한국어 노출 우선순위 반영. 사이트 변경/외부 발송/자동 일정은 미실행.
+- [ ] 같은 범위로 새 요청 ID·등록일·모집 상태와 7일 검색/유입 변화를 비교. 실제 문의 수신·앱 설치·활성 이용은 별도 운영 데이터가 확인될 때만 보고.
+
+
+## 실제 수요와 유입 자동 점검 구축 (2026-10-03)
+
+- [x] Python 표준 라이브러리 수집기 `scripts/demand_monitor.py`, 검증 `scripts/test_demand_monitor.py`, 운영 문서 `marketing/DEMAND_SYSTEM.md` 작성. 공개 목록 2개, ID 중복·등록일·모집 상태·외주/채용·지역·예산을 구분하고 실패를 0으로 기록하지 않음.
+- [x] 실제 실행: 공고 표본 20개 수집, GSC 완결 최근/이전 7일 비교 6개 응답과 동의형 방문 분석 연결. 문의 Gmail 계정 일치와 관련 제목 후보 0건 확인. 전체 문의 0으로 해석하지 않음. 비공개 결과는 `~/.codex/workflow/appdev-demand/`에 700/600 권한으로 저장.
+- [x] 오류·중복·상태·미확인/0 구분·stale 응답·복구·알림 억제·파일 권한 검증 6 tests 통과. 실제 결과와 파일 읽기 확인.
+- [x] 현재 채팅 heartbeat `automation-8` 생성 및 ACTIVE readback. 매일 10:00 KST, 의미 있는 변화만 알림. 사람 조치 gate는 반복 probe 없이 명시적 Resume 때 재확인. 기존 판매 자동화와 외부 연락 중복 없음.
+- [ ] 첫 예약 실행 증거와 추후 실제 문의 증가 확인. 카카오 수신·실제 상담/견적/계약/결제·앱 설치/활성 이용 연결은 별도 미확인. 유료 도구·구독·광고·외부 발송·사이트 배포 없이 구축 완료.
+
+
+## 2026-10-04 Portfolio Search Console 재확인
+
+- 검증된 GSC 속성 `https://delight0517.github.io/`의 완결 최근 90일(2026-07-03–2026-09-30)은 3 clicks / 88 impressions, settled through 2026-09-29. API가 반환한 top pages 14개 중 앱 제작 안내는 1 impression/0 clicks, 웹 기획 안내는 2 impressions/0 clicks였다.
+- 실제 클릭 2건은 `/releasepilot-reports/game-artist/`(4 impressions)에서, 1건은 `/releasepilot-reports/about/`(36 impressions)에서 발생했다. 검색 클릭·노출은 공개 방문, 문의, 앱 이용으로 간주하지 않는다.
+- 읽기 전용 audit에서 홈·앱 제작·웹 기획 URL은 모두 HTTP 200, indexable, self-canonical로 확인됐다. 낮은 심각도 4건: 홈 본문 119단어 및 이미지 2개 중 1개 alt 누락, 앱 제작·웹 기획 title 29/27자. 배포 브랜치는 dirty 상태이며 `origin/main`보다 12 commits 뒤라 이번 확인에서는 웹 소스를 수정하거나 배포하지 않았다.
+
+## 2026-10-04 Portfolio metrics and W04 PR status recheck
+
+- Fresh Search Console API read for `https://delight0517.github.io/`: last 90-day window requested 2026-07-04–2026-10-01, 3 clicks / 88 impressions / 3.41% CTR / average position 6.5; data is settled only through 2026-09-29. This is unchanged from the previous read and does not prove visits or inquiries.
+- Fresh page reports through 2026-09-29: `/app-development.html` had 1 impression and 0 clicks (on 2026-09-28); `/web-app-planning.html` had 2 impressions and 0 clicks (on 2026-09-25). Both pages remain separate from the three clicks recorded elsewhere on the site.
+- GA4 overview returned `notConfigured: no_scope` for `rogan2534@gmail.com`; this connection cannot verify site visits, inquiry events or conversions. Do not interpret missing access as zero activity.
+- An earlier readback before 13:05 KST showed PR #8 `OPEN` and draft. This was superseded when PR #8 was marked ready for review; see the latest W04 readback below. The isolated W04 checkout contains only the app-development price change; canonical `main` checkout remains 12 commits behind with existing dirty edits preserved. No merge, deployment or indexing request was made.
+
+## 2026-10-04 13:23 W04 current PR and acceptance status
+
+- Fresh GitHub readback: PR #8 is `OPEN`, ready for review (`draft=false`), mergeable, base `main`, head `2f7021e0ec3018ad27fd674187211acc751600c5`. The combined commit status is pending with zero status checks; no CI pass is claimed.
+- Canonical checkout remains on `main` at `c202f7c6bfa4d8d2ca856332712f377c24dc9b45`, 12 commits behind `origin/main` `97501b8aa796737fc23ca137ed4c6b98c3631e88`, with existing dirty `TODO.md`, privacy, sitemap, RiseSync, and marketing changes preserved. No source reconciliation was performed.
+- Current settled GSC evidence is still 3 clicks / 88 impressions through 2026-09-29; app-development page 1 impression / 0 clicks and web-planning page 2 / 0. GA4 remains `notConfigured: no_scope`; visits and actual inquiries are unknown, not zero.
+- W04 remains incomplete: current responsive desktop/mobile journey, working-contact-link proof, reconciliation of dirty source edits, and actual inquiry evidence are still missing. This status matches the Drive task map. PR review/release and deployment were not requested or performed; no indexing request was made.
+
+## 2026-10-04 13:26 W04 live contact-target readback
+
+- Read-only fetch of `https://delight0517.github.io/app-development.html` returned HTTP 200 (52,656 bytes). The public page still contains `27,000` and not `35,000`; PR #8 has not been released.
+- The public `문의하기` anchor resolves to `#contact` and the page contains the matching `contact` target. The public Kakao contact URL `https://open.kakao.com/me/rogan_kim` returned HTTP 200 to HEAD. The page also contains a `mailto:rogan2534@gmail.com` compose link; no message was created or sent.
+- These checks verify public HTML targets only. They do not prove a desktop/mobile rendered journey, click activation in a browser, email delivery, or an actual inquiry. W04 remains `미처리` pending those acceptance items and dirty-source reconciliation.
+
+## 2026-10-04 13:31 W04 bounded inquiry email readback
+
+- The connected Gmail profile matched the public site's mailto recipient. A last-90-day search for the exact public form subjects `앱 제작 문의` and `새 프로젝트 의뢰` returned no matching messages.
+- A broader topic query for app/web development and estimates returned seven results before category filtering. After excluding sent, draft, promotion, social and update mail, the sole remaining result was a Wishket welcome/onboarding email, not a customer inquiry. Only message metadata was used for classification; no email body was read or sent.
+- This is evidence for the connected email channel only. It does not establish zero inquiries across Kakao, other contact channels, spam/trash or messages outside the search terms/date window. W04 remains `미처리` with responsive UI, dirty-source reconciliation and cross-channel inquiry verification outstanding.
+
+## 2026-10-04 W04 preserved-source reconciliation checkpoint
+
+- [x] Canonical `main` checkout and existing dirty source were re-read after the previous integrate lease expired. Local HEAD remains `c202f7c6bfa4d8d2ca856332712f377c24dc9b45`, 12 commits behind `origin/main` `97501b8aa796737fc23ca137ed4c6b98c3631e88`; all pre-existing modified and untracked files remain preserved.
+- [x] Isolated three-way comparison found the dirty `TODO.md`, RiseSync premium page and sitemap changes apply cleanly against current origin. The privacy page has substantive conflicting claims on ad/SDK disclosure, third-party data, app version/release facts, retention and account deletion. No side was selected without current product/store evidence; no conflicting source was integrated.
+- [ ] W04 remains open: resolve each privacy claim against current released app/store and service behavior, finish source reconciliation, and capture current rendered desktop/mobile portfolio and service journeys with working contact-link activation. Settled GSC remains 3 clicks / 88 impressions through 2026-09-29; actual inquiries are not established across all channels. No merge, publish, deployment or indexing action was authorized or performed.
+
+## 2026-10-04 W04 privacy-source and public-readback comparison
+
+- [x] Compared the current working policy, `origin/main`, and the live public privacy page. Working copy SHA-256: `1edf7afaf55d2a7a28bb0c2c0afa027271c9e49241556cf599526004b2333a6f`; `origin/main` and the fetched public page both hash to `c4e85dc8c60331cd8f1e430c210fc3a93097a1596db87d33adc6897997a964eb`. The live response therefore matches current origin, not the dirty local file.
+- [x] Both current origin and live page state that ads and ad-network SDKs are absent, without naming a release version. The dirty local page limits that claim to prepared app version 1.0.39 and says prior releases may follow earlier partner policies. Current app source is `1.0.39+81`; `pubspec.yaml`, `ios/`, and `android/` contain no Appodeal/AdMob/Google Mobile Ads references. This does not establish which app version is presently distributed or whether older installed releases used ads.
+- [ ] Keep the deletion/retention wording unresolved: the client sends `DELETE /api/auth/account` and documents a seven-day soft-delete, but the canonical server implementation is not present in the inspected repositories. The dirty policy and origin/live policy differ on the exact account-linked data deleted and cloud retention; verify against the deployed server and current store versions before selecting text. W04 source reconciliation and rendered desktop/mobile evidence remain open; no page was published.
+
+## 2026-10-04 W04 App Store version and privacy-label discrepancy
+
+- [x] Read the official Korean App Store listing for `com.rogan.everytimeReminder`: it reports version 1.0.21 dated September 8, 2026. Its current privacy label lists an Identifier under data used to track users, and email address/device ID under data linked to app functionality. Source: https://apps.apple.com/kr/app/everytime-reminder/id6774095537.
+- [ ] The local app source is 1.0.39+81 with no ad SDK references, while the public privacy page says no ads/SDK and the App Store listing still shows 1.0.21 plus tracking/linked-data labels. This is a release/metadata mismatch to reconcile with the actual distributed binary and provider settings. Do not edit the store label, claim the app update is distributed, or select final legal wording from source-only evidence. Exact backend account-deletion scope and rendered responsive website evidence also remain open.
+
+## 2026-10-04 W04 exact ASC build attachment readback
+
+- [x] `workflow-control apple --app-id 6774095537` resolved the existing ASC API profile and app `com.rogan.everytimeReminder`. Read-only ASC results: version 1.0.39 is `WAITING_FOR_REVIEW`; build 94 is `VALID`, uploaded 2026-10-03 KST, and exactly attached. Build 81 is also `VALID` but is not attached. Both records exist; the exact-release gate for build 94 passes, while App Privacy publication, other metadata/compliance, and device behavior remain unverified. Public App Store still reports version 1.0.21.
+- [ ] Do not infer that build 94 shares the local 1.0.39+81 dependency contents or the no-ads claim. Confirm attached build source/runtime and Apple privacy metadata before choosing policy wording. No metadata edit, resubmission, or release was performed.
+
+## 2026-10-04 W07 latest public demand and contact-fit check
+
+- [x] Refreshed the bounded first-page Wishket sample at 14:55 KST: 20 deduplicated listings, 6 open outsourcing listings, and one open unrestricted topic match, project [158824](https://www.wishket.com/project/158824/). The public search result describes a Notion-based internal workflow workspace, 5,000,000 KRW / 30 days, and an October 7, 2026 application deadline; the direct page fetch returned HTTP 403, so current details and client identity were not independently confirmed.
+- [ ] The sample exposes no client email. The existing local draft is review-only and discloses that Notion/Airtable client deployment experience is unverified. Do not email Wishket support or an inferred client, bypass private matching, or claim a verified fit; keep W07 open until an authorized platform path or public recipient and concrete fit are verified.
+- [x] One-time `demand_monitor.py` refresh succeeded: both Wishket lists returned 10 parsed cards; consented analytics summary returned zero observed visits/events for the queried window; Search Console input was unavailable. No contact or proposal was sent.
+
+## 2026-10-05 W04 latest-origin and source reconciliation recheck
+
+- Fetched the authenticated `origin/main` read-only through the saved `delight0517` profile. Current remote is `de0324aeec6801ed507985f2e463cc2ef0aa9ee3`; canonical local `main` is `c202f7c6bfa4d8d2ca856332712f377c24dc9b45`, 14 commits behind. Existing dirty/untracked files remain untouched.
+- The working `risesync-premium.html`, `sitemap.xml`, and untracked `risesync-en.html` exactly match current origin content by SHA-256. Latest origin already contains those changes; their modified/untracked status is due to the stale local base, so no duplicate integration was made.
+- Local dirty `TODO.md` and `everytime-reminder/privacy.html` still differ from latest origin. The privacy differences include release-version and data-handling claims that remain unsupported by the currently published store version and exact deployed deletion behavior. No wording was selected or published. PR #8 remains OPEN/mergeable with base `97501b8`; it is behind current origin and has no status checks.
+- W04's visible desktop and 390px responsive page renders and internal inquiry-anchor activation are already evidenced in the Drive task map. Email delivery and cross-channel inquiry receipt remain unverified. W04 remains open; no merge, deployment, publication, indexing request, or external contact was performed.
+
+## 2026-10-05 W04 deployed account-deletion route evidence
+
+- [x] Read-only live check: `/api/health` returned HTTP 200; `GET /api/auth/account` returned HTTP 404. These GET responses do not establish DELETE behavior.
+- [x] Current fetched `origin/main` (`3a67af92a18be7462b4dd3edd59377a57847f0ce`) mounts `routes/auth.js` and `routes/account.js`; neither exposes `DELETE /api/auth/account`, and no `accountDeletion` service exists in that origin. The Everytime client still calls that DELETE path and describes a seven-day soft-delete. The inspected Git refs do not establish which branch is deployed on Render.
+- [ ] Keep deletion/retention policy wording unresolved until the deployed branch and DELETE behavior are verified. No DELETE request, server edit, or deployment was performed.
