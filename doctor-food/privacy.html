@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doctor 음식 개인정보 처리방침</title>
+<meta name="description" content="Doctor 음식(com.rogan.doctorFood) 앱의 개인정보 처리방침 — AI 음식·영양·생활 가이드, 기기 내 저장, 선택적 Google Drive 및 ChatGPT 연동, 데이터 내보내기 및 삭제 안내.">
+<link rel="canonical" href="https://delight0517.github.io/doctor-food/privacy.html" />
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; background: #fff; color: #1a1a1a; }
+  @media (prefers-color-scheme: dark) { body { background: #111; color: #e8e8e8; } a { color: #8ab4f8; } code { background:#222; } }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2.2em; border-top: 1px solid rgba(128,128,128,.25); padding-top: 1.2em; }
+  .meta { color: #888; font-size: .9rem; margin-bottom: 2em; }
+  ul { padding-left: 1.2em; }
+  li { margin: .3em 0; }
+  a { color: #1a56db; }
+  code { background: #f0f0f0; padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  footer { margin-top: 3em; font-size: .9rem; color: #888; }
+</style>
+</head>
+<body>
+
+<h1>Doctor 음식 개인정보 처리방침</h1>
+<p class="meta">시행일 및 최종 수정일: 2026년 12월 14일 · 앱 이름: Doctor 음식 (<code>com.rogan.doctorFood</code>) · 문의: <a href="mailto:imdisablebutgodisable@gmail.com">imdisablebutgodisable@gmail.com</a></p>
+
+<p>Doctor 음식(이하 “앱”)은 증상과 생활 상황을 바탕으로 음식·영양·생활 정보를 제공하는 AI 생활 가이드입니다. 의료 진단이나 처방을 제공하지 않습니다.</p>
+
+<h2>1. 처리하는 정보</h2>
+<p>앱은 사용자가 선택적으로 입력한 다음 정보를 처리합니다.</p>
+<ul>
+  <li>상담 질문과 대화 내용</li>
+  <li>나이, 키, 체중, 인종·민족 배경, 거주 지역</li>
+  <li>복용 중인 약·영양제, 알레르기, 임신·수유 상태, 신장·간 질환 여부</li>
+  <li>사용자가 입력한 보유 식료품</li>
+  <li>사용자가 선택적으로 작성하는 웰빙 일지, 기분·에너지·스트레스 자기평가, 수면·수분·움직임 기록, 생활 실천 체크와 캐릭터 설정</li>
+  <li>사용자가 선택적으로 연결하는 ChatGPT 계정의 기본 프로필 정보와 OAuth 인증 정보</li>
+  <li>앱이 생성한 임의 기기 식별자</li>
+  <li>음성 질문을 사용한 경우 기기에서 텍스트로 변환된 질문</li>
+  <li>사용자가 선택적으로 추가하는 날짜별 체성분 측정값과 보고서 품질 경고</li>
+</ul>
+<p>마이크의 원본 음성은 앱이 별도로 저장하거나 개발자 서버로 전송하지 않습니다.</p>
+<p>현재 iOS 앱의 체성분 사진 판독은 Apple Vision으로 기기 안에서 처리합니다. 원본 사진과 전체 OCR 문장은 앱 기록으로 저장하거나 서버로 전송하지 않습니다. 사용자가 측정값을 확인해 저장하면 측정 날짜·수치와 앱이 만든 보고서 품질 경고를 현재 계정의 기기 저장소에 보관하고, Drive 동기화가 연결된 경우 같은 계정의 Drive에 동기화합니다. 사용자가 <code>운동·식단 계획 만들기</code>를 누르면 확인된 측정 날짜·수치, 품질 경고와 앱 프로필 요약을 AI 답변 생성을 위해 Brainwire 서버로 전송합니다. 원본 사진과 전체 OCR 문장은 이 요청에 포함하지 않습니다.</p>
+
+<h2>2. 이용 목적</h2>
+<ul>
+  <li>사용자의 질문에 맞는 AI 답변 생성</li>
+  <li>지역과 보유 식료품을 고려한 음식·레시피 제안</li>
+  <li>위험 신호와 영양제 주의사항 안내</li>
+  <li>서비스 오남용과 과도한 요청 방지</li>
+</ul>
+
+<h2>3. 저장과 전송</h2>
+<p>프로필과 보유 식료품 등 일부 정보는 현재 사용자의 기기에 저장됩니다. 상담할 때 질문과 프로필 요약, 임의 기기 식별자는 암호화된 HTTPS 연결을 통해 Brainwire 서버와 AI 처리 제공자에게 전송됩니다.</p>
+<p>Google Drive 동기화는 사용자가 Google Drive 권한을 연결하고 동기화를 시작한 경우에만 동작합니다. 건강 프로필, 체성분 측정값, 식료품, 저장 상담·레시피, 계절 건강 기록과 웰빙 일지를 사용자의 비공개 Google Drive 앱 데이터 폴더에 저장해 같은 계정의 기기 간에 동기화합니다. 앱은 <code>drive.appdata</code> 권한만 요청하며 다른 Drive 파일은 읽지 않습니다. 동기화 토큰은 암호화해 동기화 서버에 보관하고, 건강 기록 본문은 Google Drive에 저장합니다. 동기화 함수는 기록을 전달하는 동안 처리하며 앱 자체 데이터베이스에는 건강 기록을 저장하지 않습니다. 별도 보안 저장소의 혼전순결·심리 트래커, ChatGPT 연결 토큰, 최근 피드백 대화는 Drive 동기화에서 제외됩니다. <code>내 데이터 삭제</code>를 실행하면 Drive 동기화 파일과 저장된 동기화 권한도 삭제됩니다.</p>
+<p>웰빙 일지와 ChatGPT 계정 연결은 선택 기능입니다. 사용자가 Sign in with ChatGPT 로그인과 요금제 사용 권한을 허용한 경우, AI 상담 요청은 현재 질문과 해당 상담에 포함된 건강 프로필·참고 문맥을 이 기기에서 OpenAI Responses API로 직접 전송합니다. ChatGPT 계정 연결이 없으면 기존 Brainwire 서버 경로를 사용합니다. OpenAI에 직접 보내는 상담 요청과 일지 분석 요청은 사용자의 행동으로 시작하며, 별도 보안 저장소에 기록한 혼전순결·심리 트래킹 데이터는 포함하지 않습니다. 일지 분석은 분석을 직접 요청하고 전송 확인을 마친 경우에만 오늘과 최근 14일의 일지 본문, 자기보고 수치 및 선택한 생활 체크를 전송합니다. 민감한 일지 문구가 있으면 확인 대화상자에서 별도로 알립니다. 직접 요청은 응답 상태를 저장하지 않도록 설정합니다. OAuth 토큰은 기기의 운영체제 보안 저장소에 보관하고 Brainwire 서버로 보내지 않습니다. 사용량은 사용자의 ChatGPT 플랜 허용량에 반영될 수 있으며, 별도 API 키나 API 결제는 사용하지 않습니다. 사용자는 <code>내 데이터 삭제</code>에서 기기 일지와 저장된 ChatGPT 연결 정보를 삭제할 수 있습니다. 일지는 <code>내 데이터 내보내기</code>에 포함됩니다.</p>
+<p>건강 질문은 공용 질문 캐시나 공개 피드에 저장하지 않습니다. 상담 이력 동기화가 연결된 경우 최근 질문은 사용자별 비공개 이력에 저장될 수 있으며, 앱의 <code>내 데이터 삭제</code>에서 함께 삭제할 수 있습니다. AI 답변 생성을 위해 전송된 내용은 인프라 및 AI 처리 제공자(Brainwire 및 연결된 AI 제공자, 또는 사용자가 직접 연결한 OpenAI)의 보안·오남용 방지 로그에서 운영 보안에 필요한 제한적 기간 동안 처리될 수 있습니다.</p>
+
+<h2>4. 공유와 판매</h2>
+<p>개인정보를 광고 목적으로 판매하지 않으며, 사용자 추적 광고에 이용하지 않습니다. AI 답변 생성과 서비스 운영에 필요한 범위에서만 처리 제공자에게 전송합니다.</p>
+
+<h2>5. 사용자의 선택 및 보존 기간</h2>
+<p>프로필 입력은 선택 사항입니다. 사용자는 앱에서 저장된 프로필과 식료품을 변경할 수 있습니다. 프로필 화면의 <code>내 데이터 내보내기</code>에서 프로필·식료품·최근 질문·현재 계정의 체성분 기록·일지를 JSON으로 공유할 수 있고, <code>내 데이터 삭제</code>에서 사용자별 질문 이력·현재 계정의 체성분 기록·기기 저장 정보·ChatGPT 연결 정보와 연결된 Drive 동기화 파일을 즉시 삭제할 수 있습니다. 기기 내 데이터는 사용자가 삭제하거나 앱을 제거할 때까지 보관됩니다.</p>
+
+<h2>6. 아동</h2>
+<p>Doctor 음식은 만 12세 이상 이용 등급을 기준으로 제공되며, 보호자의 동의 없이 아동의 건강 정보를 고의로 수집하지 않습니다.</p>
+
+<h2>7. 문의</h2>
+<p>개인정보 처리방침, 데이터 열람 또는 외부 삭제 요청에 관한 문의는 아래 연락처로 보내 주세요.</p>
+<ul>
+  <li>개발자 문의 이메일: <a href="mailto:imdisablebutgodisable@gmail.com">imdisablebutgodisable@gmail.com</a></li>
+  <li>개인정보 처리방침 URL: <a href="https://delight0517.github.io/doctor-food/privacy.html">https://delight0517.github.io/doctor-food/privacy.html</a></li>
+</ul>
+
+<footer>
+  Doctor 음식 · 개발자 문의: <a href="mailto:imdisablebutgodisable@gmail.com">imdisablebutgodisable@gmail.com</a>
+</footer>
+
+</body>
+</html>
