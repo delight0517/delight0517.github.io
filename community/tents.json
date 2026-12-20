@@ -69,17 +69,15 @@
    "sign": "🎮",
    "color": "#b65bd6",
    "href": "../games/",
-   "desc": "3D 전시관 · 팡팡 해적단, 용암 요새 바로 플레이",
+   "desc": "3D 전시관 · 용암 요새 바로 플레이",
    "status": "open",
-   "value": "링크 하나로 친구랑 바로 하는 협동 게임",
+   "value": "링크 하나로 친구랑 바로 하는 턴제 전술 협동 게임",
    "apps": [
-    "팡팡 해적단",
     "용암 요새"
    ],
-   "image": "https://brainwire-f2gf.onrender.com/games/pangpang/og.png",
+   "image": "https://brainwire-f2gf.onrender.com/games/lava/og.png",
    "forwho": "링크 하나로 친구랑 바로 할 게임을 찾는 분",
    "inside": [
-    "팡팡 해적단 플레이",
     "용암 요새 플레이",
     "3D 전시관"
    ]

@@ -4,20 +4,6 @@
  "intro": "바로 플레이할 수 있는 게임과 게임을 만드는 도구를 전시하는 곳이에요. 받침대를 누르면 자세히 볼 수 있어요. 끌어서 둘러보세요.",
  "exhibits": [
   {
-   "name": "팡팡 해적단",
-   "color": "#38b6ff",
-   "kind": "친구랑 협동 · 휴대폰 웹",
-   "status": "open",
-   "desc": "링크를 누르면 바로 시작해요. 친구와 같이 물풍선으로 크라켄을 물리치는 해적 협동 게임이에요.",
-   "image": "https://brainwire-f2gf.onrender.com/games/pangpang/og.png",
-   "links": [
-    {
-     "label": "바로 플레이",
-     "url": "https://brainwire-f2gf.onrender.com/games/pangpang/"
-    }
-   ]
-  },
-  {
    "name": "용암 요새: 하루 원정",
    "color": "#ff5a2a",
    "kind": "턴제 전술 협동 · 휴대폰 웹",
