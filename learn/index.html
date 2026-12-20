@@ -1,0 +1,39 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>배움과 집중 연구소</title><meta name="description" content="혼자 공부하고 성장하는 사람을 위한 무료 학습·집중 도구.">
+<style>
+:root{--bg:#f4f7fb;--ink:#1c2533;--muted:#5d6b80;--card:#fff;--line:#dbe3ee;--gold:#2f7d5b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg) repeating-linear-gradient(transparent 0 31px,#e3eaf3 31px 32px);color:var(--ink);font:17px/1.75 "Pretendard","Noto Sans KR",-apple-system,sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 22px 80px}h1{font-size:34px;margin:0;font-weight:800}h2,h3{font-weight:800}
+.tag{color:var(--gold);font-weight:700;font-size:14px;letter-spacing:.08em}.intro{color:var(--muted)}
+.item{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gold);border-radius:12px;padding:22px;margin:24px 0}
+.item h2{font-size:22px;margin:4px 0}.when{font-size:13px;color:var(--muted)}
+.gal{display:grid;grid-template-columns:1fr;gap:10px;margin:14px 0}.gal img{width:100%;border-radius:8px;border:1px solid var(--line)}
+ul{padding-left:20px}.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.btns a{padding:9px 16px;border-radius:8px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:15px;font-weight:600}.btns a.primary{background:var(--gold);color:#fff}
+.secnav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 0}.secnav a{font-size:14px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px;text-decoration:none}
+.sec h3{font-size:24px;margin:44px 0 0}.sec .lead{color:var(--muted);margin:2px 0 0}
+.together{background:#e6f2ec;border-radius:12px;padding:22px;margin-top:44px}.together h3{margin:0 0 6px}footer{color:var(--muted);font-size:14px;margin-top:40px}
+</style></head><body><main>
+<div class="tag" id="tagline"></div><h1 id="title"></h1><p class="intro" id="intro"></p>
+<nav class="secnav" id="secnav"></nav><div id="items"></div><section class="together" id="together"></section><footer id="footer"></footer>
+<script>
+// 글과 소식은 site.json과 ../devlog/updates.json에만 있어요. 이 코드는 보여 주기만 해요.
+(async()=>{
+  const get=u=>fetch(u,{cache:'no-cache'}).then(r=>r.json());
+  const [site,data]=await Promise.all([get('site.json'),get('../devlog/updates.json')]);
+  const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+  document.title=site.title;
+  for(const k of ['title','tagline','intro','footer'])document.getElementById(k).textContent=site[k];
+  const card=u=>{const feats=(site.features||{})[u.app]||[],gal=(site.gallery||{})[u.app]||(u.image?[u.image]:[]);
+    return `<section class="item"><div class="when">${esc(u.date)} · ${esc(u.kind)} · ${u.platforms.map(esc).join(', ')}</div>
+    <h2>${esc(u.app)} ${esc(u.version)}</h2><p>${esc(u.summary)}</p>
+    ${gal.length?`<div class="gal">${gal.map(s=>`<img src="${esc(s)}" alt="" loading="lazy">`).join('')}</div>`:''}
+    ${feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
+    <div class="btns">${u.links.map(l=>`<a class="${l.primary?'primary':''}" href="${esc(l.url)}">${esc(l.label)}</a>`).join('')}</div></section>`};
+  document.getElementById('secnav').innerHTML=site.sections.map(x=>`<a href="#${esc(x.id)}">${esc(x.title)}</a>`).join('')+(site.together?'<a href="#together">함께 만들어요</a>':'');
+  document.getElementById('items').innerHTML=site.sections.map(x=>{
+    const list=data.updates.filter(u=>x.apps.includes(u.app)).sort((a,b)=>b.date.localeCompare(a.date));
+    return `<div class="sec" id="${esc(x.id)}"><h3>${esc(x.title)}</h3><p class="lead">${esc(x.lead)}</p>${list.map(card).join('')||'<p class="lead">곧 소식이 올라와요.</p>'}</div>`}).join('');
+  const t=site.together;if(t)document.getElementById('together').innerHTML=`<h3>${esc(t.title)}</h3><p>${esc(t.text)}</p><div class="btns">${t.links.map(l=>`<a class="primary" href="${esc(l.url)}">${esc(l.label)}</a>`).join('')}</div>`;
+})();
+</script></main></body></html>

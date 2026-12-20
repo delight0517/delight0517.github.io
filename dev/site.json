@@ -1,0 +1,16 @@
+{
+  "title": "atlas.dev",
+  "tagline": "RELEASE NOTES · GAME ART & DEV TOOLS",
+  "intro": "블렌더, 서브스턴스 페인터, 언리얼을 오가는 게임 아티스트와 개발자를 위한 무료 도구 릴리스 노트입니다. 소스는 GitHub에 공개되어 있어요.",
+  "sections": [
+    {"id": "pipeline", "title": "asset pipeline", "lead": "에셋과 원본 파일을 복사 없이 한곳에서 연결", "apps": ["UE Asset Atlas"]},
+    {"id": "texturing", "title": "texturing", "lead": "블렌더 안에서 끝내는 텍스처 페인팅과 베이크", "apps": ["Atlas Painter Mode"]}
+  ],
+  "features": {
+    "UE Asset Atlas": ["언리얼 5.8 에셋·원본·머티리얼·할 일을 한곳에", "블렌더·페인터·언리얼 미리보기 연결, 파일 복사 없음", "Windows에서 확인됨 (macOS·Linux는 아직)"],
+    "Atlas Painter Mode": ["레이어·마스크 기반 텍스처 페인팅 (Blender 5.2+)", "노멀·AO 등 맵 원클릭 베이크", "Ctrl+Alt+Shift+P로 켜고 끄기, 끄면 원래대로", "미리보기 버전: 작업 파일 사본에서 먼저 테스트"]
+  },
+  "gallery": {},
+  "together": {"title": "contribute", "text": "버그 제보, 기능 제안, 풀 리퀘스트 모두 환영해요. 블렌더 버전과 재현 방법을 남겨 주시면 다음 릴리스에서 고칠게요.", "links": [{"label": "GitHub 저장소", "url": "https://github.com/delight0517/ue-asset-atlas"}, {"label": "디스코드", "url": "https://discord.gg/Ks78BjAhKK"}]},
+  "footer": "built by 김근후 · MIT (UE Asset Atlas)"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "배움과 집중 연구소",
+  "tagline": "SELF-GROWTH · LEARNING",
+  "intro": "혼자 공부하는 시간이 덜 외롭고 더 오래가도록, 직접 쓰려고 만든 도구들을 나눕니다. 모두 무료이고 계정 없이 시작할 수 있어요.",
+  "sections": [
+    {"id": "study", "title": "배우고 정리하기", "lead": "공부한 내용을 내 책으로 엮어 두는 도구", "apps": ["AI Educational Book"]},
+    {"id": "focus", "title": "집중하기", "lead": "딴짓을 막고 공부 시간을 지켜 주는 도구", "apps": ["FocusFence × Pomodoro"]}
+  ],
+  "features": {
+    "AI Educational Book": ["교육용 전자책을 쓰고 읽기", "내 컴퓨터에 저장, 계정 필요 없음", "Only Chat을 연결하면 AI가 초안을 도와줌"],
+    "FocusFence × Pomodoro": ["딴짓 차단과 뽀모도로 타이머를 한 화면에", "압축 풀고 vintage_pomodoro.exe 실행"]
+  },
+  "gallery": {},
+  "together": {"title": "같이 공부해요", "text": "어떻게 쓰고 계신지, 어떤 기능이 있으면 공부가 더 잘될지 들려주세요. 다음 소식에서 반영해 볼게요.", "links": [{"label": "디스코드에서 이야기하기", "url": "https://discord.gg/Ks78BjAhKK"}]},
+  "footer": "만든 사람: 김근후 · 모든 도구는 무료예요."
+}

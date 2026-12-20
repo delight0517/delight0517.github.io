@@ -79,6 +79,113 @@
      "url": "https://delight0517-art.github.io/openlp-church-kit/"
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "app": "AI Educational Book",
+   "kind": "정식 출시",
+   "version": "",
+   "categories": [
+    "growth",
+    "appdev"
+   ],
+   "platforms": [
+    "Windows",
+    "macOS"
+   ],
+   "summary": "교육용 전자책을 쓰고 읽는 앱. 계정 없이 내 컴퓨터에서 바로 써요.",
+   "image": "https://delight0517.github.io/ai-educational-book/og-image.png",
+   "post": "",
+   "links": [
+    {
+     "label": "Windows 설치",
+     "url": "https://github.com/delight0517/ai-educational-book/releases/latest/download/AI-Educational-Book-Setup.exe",
+     "primary": true
+    },
+    {
+     "label": "macOS",
+     "url": "https://github.com/delight0517/ai-educational-book/releases/latest"
+    },
+    {
+     "label": "소개 페이지",
+     "url": "https://delight0517.github.io/ai-educational-book/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "app": "FocusFence × Pomodoro",
+   "kind": "정식 출시",
+   "version": "v1.0.0",
+   "categories": [
+    "growth"
+   ],
+   "platforms": [
+    "Windows"
+   ],
+   "summary": "딴짓 차단과 뽀모도로 타이머를 한 화면에 합친 집중용 앱.",
+   "image": "",
+   "post": "",
+   "links": [
+    {
+     "label": "Windows 설치",
+     "url": "https://github.com/delight0517/FocusFense-Downloads/releases/download/windows-v1.0.0%2B760/FocusFence-Pomodoro-Windows-v1.0.0%2B760.zip",
+     "primary": true
+    },
+    {
+     "label": "소개 페이지",
+     "url": "https://delight0517.github.io/FocusFense-Downloads/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "app": "Atlas Painter Mode",
+   "kind": "미리보기",
+   "version": "1.0.0",
+   "categories": [
+    "game"
+   ],
+   "platforms": [
+    "Blender 5.2+"
+   ],
+   "summary": "블렌더에서 레이어·마스크로 텍스처를 칠하고 맵을 한 번에 굽는 애드온.",
+   "image": "",
+   "post": "",
+   "links": [
+    {
+     "label": "내려받기",
+     "url": "https://github.com/delight0517/ue-asset-atlas/releases",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "app": "UE Asset Atlas",
+   "kind": "정식 출시",
+   "version": "v1.0.0",
+   "categories": [
+    "game",
+    "appdev"
+   ],
+   "platforms": [
+    "Windows"
+   ],
+   "summary": "언리얼 5.8 에셋과 원본 파일, 할 일을 한곳에 묶는 가벼운 아카이브.",
+   "image": "",
+   "post": "",
+   "links": [
+    {
+     "label": "Windows 설치",
+     "url": "https://github.com/delight0517/ue-asset-atlas/releases/download/v1.0.0/UE-Asset-Atlas-Setup-v1.0.0.exe",
+     "primary": true
+    },
+    {
+     "label": "소개 페이지",
+     "url": "https://delight0517.github.io/ue-asset-atlas/"
+    }
+   ]
   }
  ]
 }
