@@ -1,0 +1,84 @@
+{
+ "categories": [
+  {
+   "id": "game",
+   "label": "게임"
+  },
+  {
+   "id": "appdev",
+   "label": "앱 개발"
+  },
+  {
+   "id": "community",
+   "label": "커뮤니티"
+  },
+  {
+   "id": "christian",
+   "label": "크리스천"
+  },
+  {
+   "id": "church",
+   "label": "교회"
+  },
+  {
+   "id": "game-launch",
+   "label": "게임 출시"
+  },
+  {
+   "id": "growth",
+   "label": "자기계발·교육"
+  }
+ ],
+ "updates": [
+  {
+   "date": "2026-12-20",
+   "app": "셀라 성경 (Selah)",
+   "kind": "바로 써 보기",
+   "version": "",
+   "categories": [
+    "christian"
+   ],
+   "platforms": [
+    "웹"
+   ],
+   "summary": "말씀을 읽고, 구절을 저장하고, 묵상과 기도를 기록하는 무료 성경 묵상 웹앱.",
+   "image": "https://delight0517.github.io/selah-bible-meditation/assets/previews/selah-ko-v2.jpg",
+   "post": "",
+   "links": [
+    {
+     "label": "웹에서 바로 열기",
+     "url": "https://delight0517.github.io/selah-bible-meditation/",
+     "primary": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "app": "OnAir Worship (OpenLP Church Kit)",
+   "kind": "정식 출시",
+   "version": "v1.2.0",
+   "categories": [
+    "christian",
+    "church",
+    "community"
+   ],
+   "platforms": [
+    "Windows"
+   ],
+   "summary": "예배 PPT를 원래 폰트와 레이아웃 그대로 송출하는 교회 방송용 프로그램.",
+   "image": "https://delight0517-art.github.io/openlp-church-kit/assets/s1.png",
+   "post": "",
+   "links": [
+    {
+     "label": "Windows 설치",
+     "url": "https://github.com/delight0517-art/openlp-church-kit/releases/tag/v1.2.0",
+     "primary": true
+    },
+    {
+     "label": "소개 페이지",
+     "url": "https://delight0517-art.github.io/openlp-church-kit/"
+    }
+   ]
+  }
+ ]
+}
