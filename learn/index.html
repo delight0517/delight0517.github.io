@@ -12,9 +12,10 @@ ul{padding-left:20px}.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .btns a{padding:9px 16px;border-radius:8px;border:1px solid var(--gold);color:var(--gold);text-decoration:none;font-size:15px;font-weight:600}.btns a.primary{background:var(--gold);color:#fff}
 .secnav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 0}.secnav a{font-size:14px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 12px;text-decoration:none}
 .sec h3{font-size:24px;margin:44px 0 0}.sec .lead{color:var(--muted);margin:2px 0 0}
-.together{background:#e6f2ec;border-radius:12px;padding:22px;margin-top:44px}.together h3{margin:0 0 6px}footer{color:var(--muted);font-size:14px;margin-top:40px}
+.together{background:#e6f2ec;border-radius:12px;padding:22px;margin-top:44px}.together h3{margin:0 0 6px}.story{background:#f1f7f3;border-radius:10px;padding:12px 16px;margin:12px 0}.story h4{margin:6px 0 0;font-size:14px;color:var(--gold)}.story p{margin:2px 0 6px}.maker{border-left:4px solid var(--gold);margin:18px 0;padding:6px 16px;font-style:italic}
+footer{color:var(--muted);font-size:14px;margin-top:40px}
 </style></head><body><main>
-<div class="tag" id="tagline"></div><h1 id="title"></h1><p class="intro" id="intro"></p>
+<div class="tag" id="tagline"></div><h1 id="title"></h1><p class="intro" id="intro"></p><blockquote class="maker" id="maker" hidden></blockquote>
 <nav class="secnav" id="secnav"></nav><div id="items"></div><section class="together" id="together"></section><footer id="footer"></footer>
 <script>
 // 글과 소식은 site.json과 ../devlog/updates.json에만 있어요. 이 코드는 보여 주기만 해요.
@@ -23,10 +24,10 @@ ul{padding-left:20px}.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
   const [site,data]=await Promise.all([get('site.json'),get('../devlog/updates.json')]);
   const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
   document.title=site.title;
-  for(const k of ['title','tagline','intro','footer'])document.getElementById(k).textContent=site[k];
+  for(const k of ['title','tagline','intro','footer'])document.getElementById(k).textContent=site[k];if(site.maker_note){const m=document.getElementById('maker');m.textContent=site.maker_note;m.hidden=false}
   const card=u=>{const feats=(site.features||{})[u.app]||[],gal=(site.gallery||{})[u.app]||(u.image?[u.image]:[]);
     return `<section class="item"><div class="when">${esc(u.date)} · ${esc(u.kind)} · ${u.platforms.map(esc).join(', ')}</div>
-    <h2>${esc(u.app)} ${esc(u.version)}</h2><p>${esc(u.summary)}</p>
+    <h2>${esc(u.app)} ${esc(u.version)}</h2><p>${esc(u.summary)}</p>${(()=>{const st=(site.stories||{})[u.app]||{},L=site.story_labels||{};const parts=Object.keys(L).filter(k=>st[k]);return parts.length?`<div class="story">${parts.map(k=>`<h4>${esc(L[k])}</h4><p>${esc(st[k])}</p>`).join('')}</div>`:''})()}
     ${gal.length?`<div class="gal">${gal.map(s=>`<img src="${esc(s)}" alt="" loading="lazy">`).join('')}</div>`:''}
     ${feats.length?`<ul>${feats.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}
     <div class="btns">${u.links.map(l=>`<a class="${l.primary?'primary':''}" href="${esc(l.url)}">${esc(l.label)}</a>`).join('')}</div></section>`};

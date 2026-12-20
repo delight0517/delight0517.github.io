@@ -1,0 +1,57 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>게임 전시관</title><meta name="description" content="게임을 만드는 도구와 출시 준비 중인 게임을 3D 전시관에서 둘러보세요.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0b0a12;color:#f3eefc;font:16px/1.6 "Pretendard","Noto Sans KR",-apple-system,sans-serif}
+#hall{position:fixed;inset:0}header{position:fixed;top:0;left:0;right:0;padding:18px 20px;pointer-events:none;background:linear-gradient(#0b0a12ee,transparent)}
+header a{pointer-events:auto;color:#cbb8ff;font-size:14px}.sub{color:#ff8a3d;font-weight:800;letter-spacing:.1em;font-size:13px}h1{margin:0;font-size:28px}
+.intro{color:#b9b0cc;max-width:520px;margin:4px 0 0;font-size:15px}
+#panel{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(520px,92vw);background:#17142a;border:1px solid #3a3360;border-radius:16px;padding:18px;display:none}
+#panel h2{margin:2px 0;font-size:20px}#panel .k{color:#ff8a3d;font-size:13px}#panel a{display:inline-block;margin:10px 8px 0 0;background:#7c5cff;color:#fff;text-decoration:none;border-radius:999px;padding:8px 16px}
+#panel button{position:absolute;top:10px;right:12px;background:none;border:0;color:#b9b0cc;font-size:20px;cursor:pointer}
+#list{position:fixed;right:16px;top:110px;display:flex;flex-direction:column;gap:6px}#list button{background:#17142acc;color:#f3eefc;border:1px solid #3a3360;border-radius:10px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;text-align:left}
+@media(max-width:640px){#list{top:auto;bottom:16px;right:auto;left:16px;flex-direction:row;flex-wrap:wrap}}
+</style></head><body>
+<div id="hall" aria-hidden="true"></div>
+<header><a href="../community/">← 광장으로</a><div class="sub" id="sub"></div><h1 id="title"></h1><p class="intro" id="intro"></p></header>
+<nav id="list" aria-label="전시 목록"></nav>
+<section id="panel" role="dialog" aria-live="polite"><button aria-label="닫기">×</button><div class="k"></div><h2></h2><p></p><div class="links"></div></section>
+<script type="module">
+// 전시 목록과 글은 exhibits.json에만 있어요. 이 코드는 보여 주기만 해요.
+const d=await (await fetch('exhibits.json',{cache:'no-cache'})).json();
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+for(const k of ['title','intro'])document.getElementById(k).textContent=d[k];document.getElementById('sub').textContent=d.subtitle;document.title=d.title;
+const panel=document.getElementById('panel');
+function show(i){const e=d.exhibits[i];panel.style.display='block';panel.querySelector('.k').textContent=e.kind;panel.querySelector('h2').textContent=e.name;panel.querySelector('p').textContent=e.desc;
+  panel.querySelector('.links').innerHTML=e.links.map(l=>`<a href="${esc(l.url)}">${esc(l.label)}</a>`).join('')||'<span class="k">준비 중</span>';focusOn(i);}
+panel.querySelector('button').onclick=()=>panel.style.display='none';
+document.getElementById('list').innerHTML=d.exhibits.map((e,i)=>`<button data-i="${i}">${esc(e.name)}</button>`).join('');
+document.getElementById('list').onclick=ev=>{const b=ev.target.closest('button');if(b)show(+b.dataset.i)};
+let focusOn=()=>{};
+try{
+  const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+  const {OrbitControls}=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js');
+  const el=document.getElementById('hall'),r=new THREE.WebGLRenderer({antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,2));el.appendChild(r.domElement);
+  const scene=new THREE.Scene();scene.background=new THREE.Color('#0b0a12');scene.fog=new THREE.Fog('#0b0a12',14,32);
+  const cam=new THREE.PerspectiveCamera(50,1,.1,100);cam.position.set(0,4.2,11);
+  const ctl=new OrbitControls(cam,r.domElement);ctl.target.set(0,1.2,0);ctl.enableDamping=true;ctl.maxPolarAngle=Math.PI*.48;ctl.minDistance=4;ctl.maxDistance=16;
+  scene.add(new THREE.HemisphereLight('#bfb3ff','#1a1426',.9));
+  const floor=new THREE.Mesh(new THREE.CircleGeometry(16,64),new THREE.MeshStandardMaterial({color:'#1b1730',roughness:.9}));floor.rotation.x=-Math.PI/2;scene.add(floor);
+  const n=d.exhibits.length,R=5,pickers=[];
+  d.exhibits.forEach((e,i)=>{const a=(i-(n-1)/2)*(Math.PI/(n+1))*1.4,x=Math.sin(a)*R,z=-Math.cos(a)*R+2;
+    const g=new THREE.Group();g.position.set(x,0,z);g.lookAt(0,0,6);
+    const base=new THREE.Mesh(new THREE.CylinderGeometry(.9,1,1,40),new THREE.MeshStandardMaterial({color:'#2a2445'}));base.position.y=.5;g.add(base);
+    const gem=new THREE.Mesh(e.status==='soon'?new THREE.OctahedronGeometry(.55):new THREE.BoxGeometry(.9,.9,.9),new THREE.MeshStandardMaterial({color:e.color,emissive:e.color,emissiveIntensity:.35,roughness:.4,transparent:e.status==='soon',opacity:e.status==='soon'?.55:1}));
+    gem.position.y=1.7;gem.userData.i=i;g.add(gem);pickers.push(gem);
+    const spot=new THREE.SpotLight(e.color,30,8,.5,.6);spot.position.set(0,5,1.5);spot.target=gem;g.add(spot);
+    const c=document.createElement('canvas');c.width=512;c.height=128;const t=c.getContext('2d');t.fillStyle='#fff';t.font='bold 46px sans-serif';t.textAlign='center';t.fillText(e.name,256,78);
+    const lab=new THREE.Mesh(new THREE.PlaneGeometry(2.4,.6),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true}));lab.position.set(0,2.75,0);g.add(lab);
+    scene.add(g);});
+  focusOn=i=>{const p=new THREE.Vector3();pickers[i].getWorldPosition(p);ctl.target.lerp(p,.6)};
+  const ray=new THREE.Raycaster(),m=new THREE.Vector2();let down=null;
+  r.domElement.addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+  r.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;
+    m.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(m,cam);const h=ray.intersectObjects(pickers)[0];if(h)show(h.object.userData.i)});
+  const fit=()=>{r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()};addEventListener('resize',fit);fit();
+  const clock=new THREE.Clock();r.setAnimationLoop(()=>{const t=clock.getElapsedTime();pickers.forEach((g,i)=>{g.rotation.y=t*.6+i;g.position.y=1.7+Math.sin(t*1.5+i)*.08});ctl.update();r.render(scene,cam)});
+}catch(err){document.getElementById('hall').innerHTML='';document.getElementById('intro').textContent+=' (이 기기에서는 3D 전시관을 열 수 없어 목록으로 보여 드려요.)'}
+</script></body></html>

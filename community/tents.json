@@ -1,0 +1,80 @@
+{
+ "title": "모여라 광장",
+ "subtitle": "걸어서 둘러보는 3D 광장",
+ "intro": "바닥을 눌러 걸어 다니고, 천막을 누르면 들어갈 수 있어요. 관심 있는 천막에서 써 보고, 광장 게시판(디스코드)에 이야기를 남겨 주세요.",
+ "tents": [
+  {
+   "name": "크리스천·교회",
+   "sign": "⛪",
+   "color": "#c9a25a",
+   "href": "../christian/",
+   "desc": "말씀 묵상 · 예배 방송 섬김",
+   "status": "open",
+   "value": "말씀 묵상과 예배 방송을 돕는 무료 도구",
+   "apps": [
+    "셀라 성경",
+    "OnAir Worship"
+   ],
+   "image": "https://delight0517-art.github.io/openlp-church-kit/assets/s1.png"
+  },
+  {
+   "name": "배움과 집중",
+   "sign": "📚",
+   "color": "#3f9b74",
+   "href": "../learn/",
+   "desc": "혼자 공부하고 성장하는 사람",
+   "status": "open",
+   "value": "배운 것을 모으고, 책으로 엮고, 집중을 지켜요",
+   "apps": [
+    "브레인와이어",
+    "AI Educational Book",
+    "FocusFence"
+   ],
+   "image": "https://delight0517.github.io/ai-educational-book/og-image.png"
+  },
+  {
+   "name": "개발 도구",
+   "sign": "🛠",
+   "color": "#4c7fd9",
+   "href": "../dev/",
+   "desc": "게임 아티스트와 개발자",
+   "status": "open",
+   "value": "블렌더·페인터·언리얼 사이 흩어진 파일을 한곳에",
+   "apps": [
+    "UE Asset Atlas",
+    "Atlas Painter Mode"
+   ],
+   "image": ""
+  },
+  {
+   "name": "게임",
+   "sign": "🎮",
+   "color": "#b65bd6",
+   "href": "../games/",
+   "desc": "3D 전시관 · 팡팡 해적단, 용암 요새 바로 플레이",
+   "status": "open",
+   "value": "링크 하나로 친구랑 바로 하는 협동 게임",
+   "apps": [
+    "팡팡 해적단",
+    "용암 요새"
+   ],
+   "image": "https://brainwire-f2gf.onrender.com/games/pangpang/og.png"
+  },
+  {
+   "name": "게임 출시",
+   "sign": "🚀",
+   "color": "#e0674a",
+   "href": "",
+   "desc": "출시 소식이 생기면 열려요",
+   "status": "soon",
+   "value": "새 게임이 나오면 여기서 먼저 알려요",
+   "apps": [],
+   "image": ""
+  }
+ ],
+ "board": {
+  "label": "광장 게시판 (디스코드)",
+  "url": "https://discord.gg/Ks78BjAhKK"
+ },
+ "footer": "만든 사람: 김근후 · 모든 도구는 무료예요."
+}

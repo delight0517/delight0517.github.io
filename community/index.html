@@ -1,24 +1,57 @@
 <!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>모여라 · 근후의 만드는 사람들</title><meta name="description" content="관심사별로 나뉜 도구 모임과, 의견을 나누는 커뮤니티로 가는 입구.">
+<title>모여라 광장</title><meta name="description" content="걸어서 둘러보는 3D 광장. 천막에 들어가면 크리스천·교회, 배움과 집중, 개발 도구, 게임 사이트로 이동해요.">
 <style>
-:root{--bg:#fff7f0;--ink:#2a1f1a;--muted:#7d6a5e;--card:#fff;--line:#f1dfd0;--pop:#ff6b4a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Pretendard","Noto Sans KR",-apple-system,sans-serif}
-main{max-width:760px;margin:0 auto;padding:56px 22px 80px}h1{font-size:36px;margin:0;font-weight:900}.tag{color:var(--pop);font-weight:800;letter-spacing:.06em;font-size:14px}
-.intro{color:var(--muted)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:28px 0}
-.room{display:block;text-decoration:none;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:20px;transition:transform .15s}
-.room:hover{transform:translateY(-3px);border-color:var(--pop)}.room b{font-size:20px;display:block}.room span{color:var(--muted);font-size:15px}
-.room.soon{opacity:.55;pointer-events:none}.cta{background:var(--pop);color:#fff;border-radius:20px;padding:24px;margin-top:24px}
-.cta a{display:inline-block;margin-top:10px;background:#fff;color:var(--pop);font-weight:800;text-decoration:none;border-radius:999px;padding:10px 18px}
-footer{color:var(--muted);font-size:14px;margin-top:40px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
-</style></head><body><main>
-<div class="tag">COMMUNITY</div><h1>모여라</h1>
-<p class="intro">직접 쓰려고 만든 도구를 관심사별 방으로 나눠 두었어요. 마음 가는 방에 들어가서 써 보고, 이야기를 들려주세요.</p>
-<div class="grid">
-<a class="room" href="../christian/"><b>⛪ 크리스천·교회</b><span>말씀 묵상, 예배 방송 섬김</span></a>
-<a class="room" href="../learn/"><b>📚 배움과 집중</b><span>혼자 공부하고 성장하는 사람</span></a>
-<a class="room" href="../dev/"><b>🛠 개발 도구</b><span>게임 아티스트와 개발자</span></a>
-<div class="room soon"><b>🎮 게임</b><span>준비 중 · 첫 게임 출시를 준비하고 있어요</span></div>
-</div>
-<section class="cta"><b>이야기 나누는 곳</b><p>버그 제보, 바라는 기능, 사용 후기 모두 환영해요. 다음 소식에서 고친 내용을 정리해 드려요.</p><a href="https://discord.gg/Ks78BjAhKK">디스코드 들어가기</a></section>
-<footer>만든 사람: 김근후 · 모든 도구는 무료예요.</footer>
-</main></body></html>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#2b2350;color:#f3eefc;font:16px/1.6 "Pretendard","Noto Sans KR",-apple-system,sans-serif}
+#hall{position:fixed;inset:0}header{position:fixed;top:0;left:0;right:0;padding:18px 20px;pointer-events:none;background:linear-gradient(#2b2350ee,transparent)}
+header a{pointer-events:auto;color:#cbb8ff;font-size:14px}.sub{color:#ff8a3d;font-weight:800;letter-spacing:.1em;font-size:13px}h1{margin:0;font-size:28px}
+.intro{color:#b9b0cc;max-width:520px;margin:4px 0 0;font-size:15px}
+#panel{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(520px,92vw);background:#17142a;border:1px solid #3a3360;border-radius:16px;padding:18px;display:none}
+#panel h2{margin:2px 0;font-size:20px}#panel .k{color:#ff8a3d;font-size:13px}#panel a{display:inline-block;margin:10px 8px 0 0;background:#7c5cff;color:#fff;text-decoration:none;border-radius:999px;padding:8px 16px}
+#panel button{position:absolute;top:10px;right:12px;background:none;border:0;color:#b9b0cc;font-size:20px;cursor:pointer}
+#list{position:fixed;right:16px;top:120px;bottom:70px;width:270px;overflow:auto;display:flex;flex-direction:column;gap:10px}#list .card{background:#fffaf1;color:#2a1f1a;border:0;border-radius:14px;padding:8px;font:inherit;cursor:pointer;text-align:left;box-shadow:0 6px 18px #0006}#list .card img,#list .noimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px}#list .card b{display:block;margin:6px 4px 0}#list .card span{display:block;margin:0 4px;font-size:13px;color:#6b5a4e;line-height:1.4}#list .card em{display:block;margin:4px 4px 2px;font-style:normal;font-size:12px;color:#b5562b}
+@media(max-width:640px){#list{top:auto;bottom:64px;right:0;left:0;width:auto;height:auto;max-height:none;flex-direction:row;overflow-x:auto;padding:0 12px}#list .card{min-width:220px}}
+</style></head><body>
+<div id="hall" aria-hidden="true"></div>
+<header><a href="../">← 포트폴리오</a><div class="sub" id="sub"></div><h1 id="title"></h1><p class="intro" id="intro"></p></header>
+<nav id="list" aria-label="천막 목록"></nav><a id="board" style="position:fixed;right:16px;bottom:16px;background:#ffcf5e;color:#1d1630;font-weight:800;text-decoration:none;border-radius:999px;padding:10px 18px"></a>
+<section id="panel" role="dialog" aria-live="polite"><button aria-label="닫기">×</button><div class="k"></div><h2></h2><p></p><div class="links"></div></section>
+<script type="module">
+// 전시 목록과 글은 exhibits.json에만 있어요. 이 코드는 보여 주기만 해요.
+const d=await (await fetch('tents.json',{cache:'no-cache'})).json();
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+for(const k of ['title','intro'])document.getElementById(k).textContent=d[k];document.getElementById('sub').textContent=d.subtitle;document.title=d.title;d.exhibits=d.tents.map(t=>({name:t.sign+' '+t.name,color:t.color,image:t.image||'',value:t.value||'',apps:t.apps||[],kind:t.status==='open'?(t.apps||[]).join(' · '):'준비 중',status:t.status,desc:t.value||t.desc,links:t.status==='open'&&t.href?[{label:'들어가기',url:t.href}]:[]}));if(d.board)document.getElementById('board').href=d.board.url,document.getElementById('board').textContent=d.board.label;
+const panel=document.getElementById('panel');
+function show(i){const e=d.exhibits[i];panel.style.display='block';panel.querySelector('.k').textContent=e.kind;panel.querySelector('h2').textContent=e.name;panel.querySelector('p').innerHTML=(e.image?`<img src="${esc(e.image)}" alt="" style="width:100%;border-radius:10px;margin:6px 0">`:'')+esc(e.desc)+(e.apps&&e.apps.length?`<br><small>${e.apps.map(esc).join(' · ')}</small>`:'');
+  panel.querySelector('.links').innerHTML=e.links.map(l=>`<a href="${esc(l.url)}">${esc(l.label)}</a>`).join('')||'<span class="k">준비 중</span>';focusOn(i);}
+panel.querySelector('button').onclick=()=>panel.style.display='none';
+document.getElementById('list').innerHTML=d.exhibits.map((e,i)=>`<button data-i="${i}" class="card">${e.image?`<img src="${esc(e.image)}" alt="" loading="lazy">`:`<div class="noimg" style="background:${esc(e.color)}">화면 준비 중</div>`}<b>${esc(e.name)}</b><span>${esc(e.value||e.desc)}</span>${e.apps&&e.apps.length?`<em>${e.apps.map(esc).join(' · ')}</em>`:''}</button>`).join('');
+document.getElementById('list').onclick=ev=>{const b=ev.target.closest('button');if(b)show(+b.dataset.i)};
+let focusOn=()=>{};
+try{
+  const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
+  const {OrbitControls}=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js');
+  const el=document.getElementById('hall'),r=new THREE.WebGLRenderer({antialias:true});r.setPixelRatio(Math.min(devicePixelRatio,2));el.appendChild(r.domElement);
+  const scene=new THREE.Scene();scene.background=new THREE.Color('#2b2350');scene.fog=new THREE.Fog('#2b2350',18,40);
+  const cam=new THREE.PerspectiveCamera(50,1,.1,100);cam.position.set(0,3,4.5);
+  const ctl=new OrbitControls(cam,r.domElement);ctl.target.set(0,1.2,0);ctl.enableDamping=true;ctl.maxPolarAngle=Math.PI*.48;ctl.minDistance=4;ctl.maxDistance=16;
+  scene.add(new THREE.HemisphereLight('#bfb3ff','#1a1426',.9));
+  const floor=new THREE.Mesh(new THREE.CircleGeometry(16,64),new THREE.MeshStandardMaterial({color:'#1b1730',roughness:.9}));floor.rotation.x=-Math.PI/2;scene.add(floor);
+  const n=d.exhibits.length,R=5,pickers=[];for(let k=0;k<40;k++){const b=new THREE.Mesh(new THREE.SphereGeometry(.07),new THREE.MeshBasicMaterial({color:'#ffd36e'}));const a=k/40*Math.PI*2;b.position.set(Math.sin(a)*8,4.6+Math.sin(k)*.15,Math.cos(a)*8);scene.add(b)}scene.add(new THREE.PointLight('#ffcf5e',20,20).translateY(5));
+  d.exhibits.forEach((e,i)=>{const a=i/n*Math.PI*2,x=Math.sin(a)*6,z=Math.cos(a)*6;
+    const g=new THREE.Group();g.position.set(x,0,z);g.lookAt(0,0,0);
+    const base=new THREE.Mesh(new THREE.CylinderGeometry(1.3,1.3,1.4,10),new THREE.MeshStandardMaterial({color:e.color,roughness:.7,transparent:e.status==='soon',opacity:e.status==='soon'?.45:1}));base.position.y=.7;g.add(base);const roof=new THREE.Mesh(new THREE.ConeGeometry(1.7,1.6,10),new THREE.MeshStandardMaterial({color:'#fff4e3'}));roof.position.y=2.2;g.add(roof);base.userData.i=i;pickers.push(base);
+    const gem=new THREE.Mesh(e.status==='soon'?new THREE.OctahedronGeometry(.55):new THREE.BoxGeometry(.9,.9,.9),new THREE.MeshStandardMaterial({color:e.color,emissive:e.color,emissiveIntensity:.35,roughness:.4,transparent:e.status==='soon',opacity:e.status==='soon'?.55:1}));
+    gem.scale.setScalar(.35);gem.position.y=3.3;gem.userData.i=i;g.add(gem);pickers.push(gem);
+    const spot=new THREE.SpotLight(e.color,30,8,.5,.6);spot.position.set(0,5,1.5);spot.target=gem;g.add(spot);
+    const c=document.createElement('canvas');c.width=512;c.height=128;const t=c.getContext('2d');t.fillStyle='#fff';t.font='bold 46px sans-serif';t.textAlign='center';t.fillText(e.name,256,78);
+    const lab=new THREE.Mesh(new THREE.PlaneGeometry(2.4,.6),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true}));lab.position.set(0,4,0);g.add(lab);if(e.image){new THREE.TextureLoader().setCrossOrigin('anonymous').load(e.image,tx=>{const bn=new THREE.Mesh(new THREE.PlaneGeometry(1.9,1.07),new THREE.MeshBasicMaterial({map:tx}));bn.position.set(0,1.05,1.32);g.add(bn)})}
+    scene.add(g);});
+  focusOn=i=>{const p=new THREE.Vector3();pickers.find(o=>o.userData.i===i).getWorldPosition(p);walk=p.setY(1.2).multiplyScalar(.6)};
+  const ray=new THREE.Raycaster(),m=new THREE.Vector2();let down=null,walk=null;
+  r.domElement.addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+  r.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;
+    m.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(m,cam);const h=ray.intersectObjects(pickers)[0];if(h){show(h.object.userData.i);return}const f=ray.intersectObject(floor)[0];if(f){walk=f.point.clone().setY(1.2)}});
+  const fit=()=>{r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix()};addEventListener('resize',fit);fit();
+  const clock=new THREE.Clock();r.setAnimationLoop(()=>{const t=clock.getElapsedTime();pickers.forEach((g,i)=>{if(g.position.y>3){g.rotation.y=t*.8+i;g.position.y=3.3+Math.sin(t*1.5+i)*.1}});if(walk){const dv=walk.clone().sub(ctl.target).multiplyScalar(.06);ctl.target.add(dv);cam.position.add(dv);if(dv.length()<.002)walk=null}ctl.update();r.render(scene,cam)});
+}catch(err){document.getElementById('hall').innerHTML='';document.getElementById('intro').textContent+=' (이 기기에서는 3D 전시관을 열 수 없어 목록으로 보여 드려요.)'}
+</script></body></html>

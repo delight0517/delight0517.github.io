@@ -1,0 +1,62 @@
+{
+ "title": "게임 전시관",
+ "subtitle": "GAME HALL",
+ "intro": "바로 플레이할 수 있는 게임과 게임을 만드는 도구를 전시하는 곳이에요. 받침대를 누르면 자세히 볼 수 있어요. 끌어서 둘러보세요.",
+ "exhibits": [
+  {
+   "name": "팡팡 해적단",
+   "color": "#38b6ff",
+   "kind": "친구랑 협동 · 휴대폰 웹",
+   "status": "open",
+   "desc": "링크를 누르면 바로 시작해요. 친구와 같이 물풍선으로 크라켄을 물리치는 해적 협동 게임이에요.",
+   "image": "https://brainwire-f2gf.onrender.com/games/pangpang/og.png",
+   "links": [
+    {
+     "label": "바로 플레이",
+     "url": "https://brainwire-f2gf.onrender.com/games/pangpang/"
+    }
+   ]
+  },
+  {
+   "name": "용암 요새: 하루 원정",
+   "color": "#ff5a2a",
+   "kind": "턴제 전술 협동 · 휴대폰 웹",
+   "status": "open",
+   "desc": "5줄 턴제 전술로 적 요새를 무너뜨리는 협동 게임이에요. 링크를 누르면 바로 시작하고, 친구 방도 만들 수 있어요.",
+   "image": "https://brainwire-f2gf.onrender.com/games/lava/og.png",
+   "links": [
+    {
+     "label": "바로 플레이",
+     "url": "https://brainwire-f2gf.onrender.com/games/lava/"
+    }
+   ]
+  },
+  {
+   "name": "Game Council Studio",
+   "color": "#7c5cff",
+   "kind": "게임 기획 도구",
+   "status": "open",
+   "desc": "여러 AI가 함께 게임 기획 회의를 하고, 회의록과 기획서, 콘셉트 아트까지 만들어 주는 Windows 앱.",
+   "links": [
+    {
+     "label": "소스 보기",
+     "url": "https://github.com/delight0517/game-council-studio"
+    }
+   ]
+  },
+  {
+   "name": "Game Making Desk",
+   "color": "#2fb59a",
+   "kind": "게임 기획 노트",
+   "status": "open",
+   "desc": "게임 기획 노트, 스토리보드, 집중용 AI 채팅을 한 책상에 모은 내 컴퓨터용 도구 (MIT).",
+   "links": [
+    {
+     "label": "소스 보기",
+     "url": "https://github.com/delight0517/game-making-desk"
+    }
+   ]
+  }
+ ],
+ "footer": "만든 사람: 김근후"
+}
