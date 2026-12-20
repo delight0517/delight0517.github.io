@@ -15,7 +15,13 @@
     "셀라 성경",
     "OnAir Worship"
    ],
-   "image": "https://delight0517-art.github.io/openlp-church-kit/assets/s1.png"
+   "image": "https://delight0517-art.github.io/openlp-church-kit/assets/s1.png",
+   "forwho": "교회에서 PPT·예배 방송을 섬기는 분, 성경 읽는 환경을 바꿔 보고 싶은 분",
+   "inside": [
+    "개발 일지",
+    "OnAir Worship 설치",
+    "셀라 성경 웹"
+   ]
   },
   {
    "name": "배움과 집중",
@@ -30,7 +36,14 @@
     "AI Educational Book",
     "FocusFence"
    ],
-   "image": "https://delight0517.github.io/ai-educational-book/og-image.png"
+   "image": "https://delight0517.github.io/ai-educational-book/og-image.png",
+   "forwho": "혼자 공부하며 배운 걸 오래 남기고 싶은 분",
+   "inside": [
+    "브레인와이어 체험",
+    "AI Educational Book",
+    "FocusFence",
+    "3D 배움의 길"
+   ]
   },
   {
    "name": "개발 도구",
@@ -44,7 +57,12 @@
     "UE Asset Atlas",
     "Atlas Painter Mode"
    ],
-   "image": ""
+   "image": "",
+   "forwho": "블렌더·서브스턴스 페인터·언리얼을 오가는 3D 아티스트",
+   "inside": [
+    "UE Asset Atlas 설치",
+    "Atlas Painter Mode 미리보기"
+   ]
   },
   {
    "name": "게임",
@@ -58,7 +76,13 @@
     "팡팡 해적단",
     "용암 요새"
    ],
-   "image": "https://brainwire-f2gf.onrender.com/games/pangpang/og.png"
+   "image": "https://brainwire-f2gf.onrender.com/games/pangpang/og.png",
+   "forwho": "링크 하나로 친구랑 바로 할 게임을 찾는 분",
+   "inside": [
+    "팡팡 해적단 플레이",
+    "용암 요새 플레이",
+    "3D 전시관"
+   ]
   },
   {
    "name": "게임 출시",
@@ -72,5 +96,9 @@
    "image": ""
   }
  ],
- "footer": "만든 사람: 김근후 · 모든 도구는 무료예요."
+ "footer": "만든 사람: 김근후 · 모든 도구는 무료예요.",
+ "hero": {
+  "title": "김근후가 직접 쓰려고 만든 앱과 게임, 그리고 만든 이야기",
+  "sub": "모두 무료로 써 볼 수 있어요. 나에게 맞는 곳부터 골라 보세요."
+ }
 }
