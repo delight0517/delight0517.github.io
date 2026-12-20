@@ -13,13 +13,13 @@ header a{pointer-events:auto;color:#cbb8ff;font-size:14px}.sub{color:#ff8a3d;fon
 </style></head><body>
 <div id="hall" aria-hidden="true"></div>
 <header><a href="../">← 포트폴리오</a><div class="sub" id="sub"></div><h1 id="title"></h1><p class="intro" id="intro"></p></header>
-<nav id="list" aria-label="천막 목록"></nav><a id="board" style="position:fixed;right:16px;bottom:16px;background:#ffcf5e;color:#1d1630;font-weight:800;text-decoration:none;border-radius:999px;padding:10px 18px"></a>
+<nav id="list" aria-label="천막 목록"></nav>
 <section id="panel" role="dialog" aria-live="polite"><button aria-label="닫기">×</button><div class="k"></div><h2></h2><p></p><div class="links"></div></section>
 <script type="module">
 // 전시 목록과 글은 exhibits.json에만 있어요. 이 코드는 보여 주기만 해요.
 const d=await (await fetch('tents.json',{cache:'no-cache'})).json();
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-for(const k of ['title','intro'])document.getElementById(k).textContent=d[k];document.getElementById('sub').textContent=d.subtitle;document.title=d.title;d.exhibits=d.tents.map(t=>({name:t.sign+' '+t.name,color:t.color,image:t.image||'',value:t.value||'',apps:t.apps||[],kind:t.status==='open'?(t.apps||[]).join(' · '):'준비 중',status:t.status,desc:t.value||t.desc,links:t.status==='open'&&t.href?[{label:'들어가기',url:t.href}]:[]}));if(d.board)document.getElementById('board').href=d.board.url,document.getElementById('board').textContent=d.board.label;
+for(const k of ['title','intro'])document.getElementById(k).textContent=d[k];document.getElementById('sub').textContent=d.subtitle;document.title=d.title;d.exhibits=d.tents.map(t=>({name:t.sign+' '+t.name,color:t.color,image:t.image||'',value:t.value||'',apps:t.apps||[],kind:t.status==='open'?(t.apps||[]).join(' · '):'준비 중',status:t.status,desc:t.value||t.desc,links:t.status==='open'&&t.href?[{label:'들어가기',url:t.href}]:[]}));
 const panel=document.getElementById('panel');
 function show(i){const e=d.exhibits[i];panel.style.display='block';panel.querySelector('.k').textContent=e.kind;panel.querySelector('h2').textContent=e.name;panel.querySelector('p').innerHTML=(e.image?`<img src="${esc(e.image)}" alt="" style="width:100%;border-radius:10px;margin:6px 0">`:'')+esc(e.desc)+(e.apps&&e.apps.length?`<br><small>${e.apps.map(esc).join(' · ')}</small>`:'');
   panel.querySelector('.links').innerHTML=e.links.map(l=>`<a href="${esc(l.url)}">${esc(l.label)}</a>`).join('')||'<span class="k">준비 중</span>';focusOn(i);}
