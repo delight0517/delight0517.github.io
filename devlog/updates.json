@@ -32,28 +32,6 @@
  "updates": [
   {
    "date": "2026-12-20",
-   "app": "Brainwire (브레인와이어)",
-   "kind": "바로 써 보기",
-   "version": "",
-   "categories": [
-    "growth"
-   ],
-   "platforms": [
-    "웹"
-   ],
-   "summary": "붙여 넣은 링크나 메모를 정리하고, 간격 반복으로 오래 기억하게 돕는 AI 학습 앱.",
-   "image": "",
-   "post": "",
-   "links": [
-    {
-     "label": "브라우저에서 체험",
-     "url": "https://delight0517.github.io/releasepilot-reports/apps/brainwire/",
-     "primary": true
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
    "app": "셀라 성경 (Selah)",
    "kind": "바로 써 보기",
    "version": "",

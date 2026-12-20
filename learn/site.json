@@ -6,10 +6,9 @@
   {
    "id": "study",
    "title": "배우고 정리하기",
-   "lead": "배운 것을 정리하고 오래 기억하게 돕는 도구",
+   "lead": "배운 것을 내 책으로 엮어 두는 도구",
    "apps": [
-    "AI Educational Book",
-    "Brainwire (브레인와이어)"
+    "AI Educational Book"
    ]
   },
   {
@@ -30,11 +29,6 @@
   "FocusFence × Pomodoro": [
    "딴짓 차단과 뽀모도로 타이머를 한 화면에",
    "압축 풀고 vintage_pomodoro.exe 실행"
-  ],
-  "Brainwire (브레인와이어)": [
-   "링크·메모를 붙여 넣으면 정리",
-   "간격 반복으로 복습",
-   "계정 없이 브라우저에서 바로 체험 (AI 답변은 예시)"
   ]
  },
  "gallery": {},
@@ -60,11 +54,6 @@
  },
  "stories": {
   "AI Educational Book": {
-   "why": "",
-   "moment": "",
-   "forwho": ""
-  },
-  "Brainwire (브레인와이어)": {
    "why": "",
    "moment": "",
    "forwho": ""

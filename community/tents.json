@@ -30,16 +30,14 @@
    "href": "../learn/",
    "desc": "혼자 공부하고 성장하는 사람",
    "status": "open",
-   "value": "배운 것을 모으고, 책으로 엮고, 집중을 지켜요",
+   "value": "배운 것을 책으로 엮고, 집중을 지켜요",
    "apps": [
-    "브레인와이어",
     "AI Educational Book",
     "FocusFence"
    ],
    "image": "https://delight0517.github.io/ai-educational-book/og-image.png",
    "forwho": "혼자 공부하며 배운 걸 오래 남기고 싶은 분",
    "inside": [
-    "브레인와이어 체험",
     "AI Educational Book",
     "FocusFence",
     "3D 배움의 길"

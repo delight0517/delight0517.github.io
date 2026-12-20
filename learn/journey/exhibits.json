@@ -1,21 +1,56 @@
 {
-  "title": "배움의 길",
-  "subtitle": "LEARNING JOURNEY · 3D",
-  "intro": "배움은 모으고, 엮고, 지켜 내는 길이라고 생각해요. 길 위의 돌을 누르면 그 단계를 돕는 도구를 볼 수 있어요. 끌어서 둘러보세요.",
-  "back": {"label": "← 배움과 집중 연구소", "url": "../"},
-  "theme": {"bg": "#0d1a17", "floor": "#14302a", "accent": "#7fe0b5", "layout": "path"},
-  "exhibits": [
-    {"name": "1. 모으고 기억하기", "color": "#7fe0b5", "kind": "Brainwire (브레인와이어)", "status": "open",
-     "desc": "흩어진 링크와 메모를 붙여 넣으면 정리하고, 간격 반복으로 오래 기억하게 도와줘요. 계정 없이 브라우저에서 바로 체험할 수 있어요.",
-     "links": [{"label": "브라우저에서 체험", "url": "https://delight0517.github.io/releasepilot-reports/apps/brainwire/"}]},
-    {"name": "2. 내 책으로 엮기", "color": "#f2c86b", "kind": "AI Educational Book", "status": "open",
-     "desc": "배운 것을 교육용 전자책으로 엮어 두는 앱이에요. 내 컴퓨터에 저장해서 계정이 필요 없어요.",
-     "links": [{"label": "Windows 설치", "url": "https://github.com/delight0517/ai-educational-book/releases/latest/download/AI-Educational-Book-Setup.exe"}, {"label": "macOS", "url": "https://github.com/delight0517/ai-educational-book/releases/latest"}]},
-    {"name": "3. 집중 지키기", "color": "#ff9a7a", "kind": "FocusFence × Pomodoro", "status": "open",
-     "desc": "딴짓을 막고 뽀모도로로 공부 시간을 지켜 주는 Windows 앱이에요.",
-     "links": [{"label": "Windows 설치 (ZIP)", "url": "https://github.com/delight0517/FocusFense-Downloads/releases/download/windows-v1.0.0%2B760/FocusFence-Pomodoro-Windows-v1.0.0%2B760.zip"}]},
-    {"name": "다음 걸음", "color": "#9aa8ff", "kind": "준비 중", "status": "soon",
-     "desc": "길은 계속 이어져요. 새 학습 도구가 나오면 이 자리에 놓을게요.", "links": []}
-  ],
-  "footer": "만든 사람: 김근후"
+ "title": "배움의 길",
+ "subtitle": "LEARNING JOURNEY · 3D",
+ "intro": "배움은 엮고, 지켜 내는 길이라고 생각해요. 길 위의 돌을 누르면 그 단계를 돕는 도구를 볼 수 있어요. 끌어서 둘러보세요.",
+ "back": {
+  "label": "← 배움과 집중 연구소",
+  "url": "../"
+ },
+ "theme": {
+  "bg": "#0d1a17",
+  "floor": "#14302a",
+  "accent": "#7fe0b5",
+  "layout": "path"
+ },
+ "exhibits": [
+  {
+   "name": "1. 내 책으로 엮기",
+   "color": "#f2c86b",
+   "kind": "AI Educational Book",
+   "status": "open",
+   "desc": "배운 것을 교육용 전자책으로 엮어 두는 앱이에요. 내 컴퓨터에 저장해서 계정이 필요 없어요.",
+   "links": [
+    {
+     "label": "Windows 설치",
+     "url": "https://github.com/delight0517/ai-educational-book/releases/latest/download/AI-Educational-Book-Setup.exe"
+    },
+    {
+     "label": "macOS",
+     "url": "https://github.com/delight0517/ai-educational-book/releases/latest"
+    }
+   ]
+  },
+  {
+   "name": "2. 집중 지키기",
+   "color": "#ff9a7a",
+   "kind": "FocusFence × Pomodoro",
+   "status": "open",
+   "desc": "딴짓을 막고 뽀모도로로 공부 시간을 지켜 주는 Windows 앱이에요.",
+   "links": [
+    {
+     "label": "Windows 설치 (ZIP)",
+     "url": "https://github.com/delight0517/FocusFense-Downloads/releases/download/windows-v1.0.0%2B760/FocusFence-Pomodoro-Windows-v1.0.0%2B760.zip"
+    }
+   ]
+  },
+  {
+   "name": "다음 걸음",
+   "color": "#9aa8ff",
+   "kind": "준비 중",
+   "status": "soon",
+   "desc": "길은 계속 이어져요. 새 학습 도구가 나오면 이 자리에 놓을게요.",
+   "links": []
+  }
+ ],
+ "footer": "만든 사람: 김근후"
 }
