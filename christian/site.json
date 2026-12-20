@@ -1,31 +1,54 @@
 {
-  "title": "크리스천 · 교회 커뮤니티",
-  "tagline": "CHRISTIAN · CHURCH COMMUNITY",
-  "intro": "말씀을 묵상하는 분, 주일 예배 방송을 섬기는 분, 교회 공동체를 위해 무언가 만드는 분들이 함께 쓰고 나누는 곳이에요. 여기 있는 도구는 모두 무료예요.",
-  "sections": [
-    {"id": "word", "title": "말씀과 묵상", "lead": "혼자, 또 함께 말씀 앞에 머무는 시간을 돕는 도구", "apps": ["셀라 성경 (Selah)"]},
-    {"id": "worship", "title": "예배와 미디어 섬김", "lead": "주일마다 화면과 송출을 챙기는 방송·미디어 팀을 위한 도구", "apps": ["OnAir Worship (OpenLP Church Kit)"]}
+ "title": "크리스천 · 교회 개발 일지",
+ "tagline": "CHRISTIAN · CHURCH DEV LOG",
+ "intro": "시골 교회에서 PPT로 섬기며 만든 도구들의 개발 일지예요. 왜 만들게 되었는지부터 적고, 써 볼 수 있는 링크는 그 아래에 있어요.",
+ "sections": [
+  {
+   "id": "word",
+   "title": "말씀과 묵상",
+   "lead": "일지에 적은 셀라 성경을 웹에서 바로 열어 볼 수 있어요.",
+   "apps": [
+    "셀라 성경 (Selah)"
+   ]
+  },
+  {
+   "id": "worship",
+   "title": "예배와 미디어 섬김",
+   "lead": "일지에 적은 도구를 직접 써 볼 수 있어요.",
+   "apps": [
+    "OnAir Worship (OpenLP Church Kit)"
+   ]
+  }
+ ],
+ "features": {
+  "OnAir Worship (OpenLP Church Kit)": [
+   "PPT를 끌어다 놓으면 원래 폰트와 레이아웃 그대로 송출",
+   "버튼 하나로 로고 숨기기",
+   "0.3초 부드러운 페이드 전환",
+   "급하게 연달아 눌러도 0.5초 간격으로 안정적으로 넘김",
+   "OpenLP 3.1에서 멈춤 방지"
   ],
-  "features": {
-    "OnAir Worship (OpenLP Church Kit)": [
-      "PPT를 끌어다 놓으면 원래 폰트와 레이아웃 그대로 송출",
-      "버튼 하나로 로고 숨기기",
-      "0.3초 부드러운 페이드 전환",
-      "급하게 연달아 눌러도 0.5초 간격으로 안정적으로 넘김",
-      "OpenLP 3.1에서 멈춤 방지"
-    ],
-    "셀라 성경 (Selah)": ["말씀 읽기와 구절 저장", "묵상·기도 기록", "퀴즈로 다시 보기"]
-  },
-  "gallery": {
-    "OnAir Worship (OpenLP Church Kit)": [
-      "https://delight0517-art.github.io/openlp-church-kit/assets/s1.png",
-      "https://delight0517-art.github.io/openlp-church-kit/assets/s2.png"
-    ]
-  },
-  "together": {
-    "title": "함께 만들어요",
-    "text": "우리 교회에서는 이렇게 쓰고 있다, 이런 도구가 있으면 좋겠다는 이야기를 들려주세요. 다음 소식에서 함께 나누고, 필요한 기능은 만들어 볼게요.",
-    "links": [{"label": "디스코드에서 이야기하기", "url": "https://discord.gg/Ks78BjAhKK"}]
-  },
-  "footer": "만든 사람: 김근후 · 모든 도구는 무료예요."
+  "셀라 성경 (Selah)": [
+   "말씀 읽기와 구절 저장",
+   "묵상·기도 기록",
+   "퀴즈로 다시 보기"
+  ]
+ },
+ "gallery": {
+  "OnAir Worship (OpenLP Church Kit)": [
+   "https://delight0517-art.github.io/openlp-church-kit/assets/s1.png",
+   "https://delight0517-art.github.io/openlp-church-kit/assets/s2.png"
+  ]
+ },
+ "together": {
+  "title": "써 보고 알려 주세요",
+  "text": "써 보시고 의견을 남겨 주시면, 다음 일지에 반영해서 적을게요.",
+  "links": [
+   {
+    "label": "디스코드에서 이야기하기",
+    "url": "https://discord.gg/Ks78BjAhKK"
+   }
+  ]
+ },
+ "footer": "만든 사람: 김근후 · 모든 도구는 무료예요."
 }
